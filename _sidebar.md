@@ -3,7 +3,6 @@
 ## Survey of Databases
 * [Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Database-Systems)
 * [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
-* [Neo4j & Cypher Queries](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Neo4j)
-
+* [Neo4j & Cypher Queries](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Neo4j-for-clinical-data)
 ## Report on the Project
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
