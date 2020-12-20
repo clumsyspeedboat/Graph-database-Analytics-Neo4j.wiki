@@ -1,1 +1,29 @@
-## Database Management Systems
+# Database Management Systems
+
+## Criteria to compare the graph database with other databases
+
+| Criteria | RDBMS | Object-oriented database | Graph database(NoSql database) |
+|----------|-------|----------------------------|------------------------------|
+| **Data model** | Data is stored in the form of rows and columns. Since RDBMS does not store relationships, it requires less space.| Stores data as objects as well as methods to use it. Needs higher space in comparison to RDBMS. | Graph data is kept in store files, each of which contains data for a specific part of the graph, such as nodes, relationships, labels, and properties |
+**Flexibility**: _adaptability to change_ | Changing the table design may require a complete rebuild. Can be altered once the database is deployed however can take significantly more time than the graph database.| New objects can easily be constructed from existing objects. | Allows the addition of new nodes and relationship without compromising the existing network|
+**Query language**| Standard query language (SQL) | Exist a standard language but hardly implemented | No standard query language yet |
+**Query Performance** | Performs well for simple, structured data but is not well suited for the data with many many-to-many relationships.|No join is required as objects can be accessed by using pointers | Performs exceptionally well for traversal queries, highly interconnected data, deep and complex queries. | Numeric queries are less efficient since the indexing mechanism used in the graph database was based on strings 
+|**Integrity constraints**: _Rule that defines the set of consistent database states or changes of state or both. _| There are four types of integrity constraints: Domain Constraint, Entity Integrity constraints, Referential Integrity Constraint, Key Constraint | Consistency constraints have not been fully implemented. Provides only a limited number of features for integrity constraints | Integrity constraints support is still under development in a graph database |
+**Maturity and level of support**: _how thoroughly tested it is_ | Development of RBMS leads back to 1974 making it one of the oldest and reliable DBMS.|Development is still going on therefore a sufficient number of Programmers and Database Administrators are available for OODBMS.|Development of graph database boomed in 1998 so comparatively it can be considered still in development.|
+**Ease of programming**|The common language makes transitioning between implementation easier | It is direct and extensive support to OO programming.|Graph database are language-specific and have their own API making transitioning between graphs databases difficult|
+**Security**| contains extensive support for ACL-based security, built-in multi-user support | most of the Object-Oriented Databases do not support the authorization | Contains some access control list (ACL) security mechanism but lack support for multiuser environments(both handled in application level)|
+**Scalability**| Relational model operations cannot be extended because the Relational Data Model has a fixed number of SQL operations.|It provides full support to advance applications. A set of processes can be extended easily | Functionality can be extended easily by using API and plugins.|
+
+From above we can conclude that the choice of databases depends on the type of data we have on hand. If our data is quite simple and structured then a Relational Database is enough however to deal with highly interrelated data, a Graph database would be a wise choice. A graph database is highly efficient for deep and complex analysis. Whereas for handling the complex graphical & hypermedia data and advance applications, an Object-Oriented Database System can be an alternative to traditional database
+
+
+**References**
+
+Angles, R., A Comparison of Current Graph Database Models,_2012 IEEE 28th International Conference on Data Engineering Workshops_, IEEE, 2012
+
+Vicknair, C.; Macias, M.; Zhao, Z.; Nan, X.; Chen, Y. & Wilkins, D.
+A comparison of a graph database and a relational database 
+_Proceedings of the 48th Annual Southeast Regional Conference on - ACM SE '10_, ACM Press, 2010
+
+Aziz, T.; Haq, E.-u. & Muhammad, D., Performance based Comparison between RDBMS and OODBMS 
+_International Journal of Computer Applications, Foundation of Computer Science_, 2018, 180, 42-46
