@@ -9,6 +9,15 @@ Neo4j is a powerful graph database tool that not only focuses on data but also i
 
 With Neo4j, we can map, store, and traverse networks of highly connected data to find unexplored contexts and hidden relationships. Also, Neo4j makes it possible for us to create and maintain the database in a logical fashion. Here, the Whiteboard model is the physical model (i.e the data is stored in the same way as the model represents). Nodes and properties can be easily removed or added and its speed, agility give it an extra edge over all the other databases currently available.
 
+
+## Use Cases of Neo4j
+* Data management
+* Fraud Detection
+* Graph-based search
+* Networking and IT operation
+* Identity and Access Management.
+
+
 ## Cypher Query Language
 
 Neo4j uses Cypher as its standard query language which is optimized for graphs. Cypher is simple yet a very powerful querying language which allows us to interpret intensely complicated database to be expressed quite easily and efficiently. Cypher is a declarative query language and was inspired by a number of different approaches such as SQL, SPARQL, Pythons, etc. 
