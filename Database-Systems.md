@@ -17,7 +17,7 @@
 From above we can conclude that the choice of databases depends on the type of data we have on hand. If our data is quite simple and structured then a Relational Database is enough however to deal with highly interrelated data, a Graph database would be a wise choice. A graph database is highly efficient for deep and complex analysis. Whereas for handling the complex graphical & hypermedia data and advance applications, an Object-Oriented Database System can be an alternative to traditional database
 
 
-**References**
+### References
 
 Angles, R., A Comparison of Current Graph Database Models,_2012 IEEE 28th International Conference on Data Engineering Workshops_, IEEE, 2012
 
