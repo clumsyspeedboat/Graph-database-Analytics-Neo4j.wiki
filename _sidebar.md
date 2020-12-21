@@ -6,3 +6,4 @@
 * [Neo4j & Cypher Queries](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Neo4j-for-clinical-data)
 ## Report on the Project
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
+* [Research Question](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Research)
