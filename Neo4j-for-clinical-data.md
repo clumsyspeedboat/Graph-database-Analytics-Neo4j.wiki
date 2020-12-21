@@ -42,9 +42,10 @@ Nodes are always in closed inside round brackets to make them look comparable to
 
 **Nodes constitute of:**
 
-* **Node variable** is similar to variable in a programming language. We can use variable later to reference the node while querying.
+* **Node variable** is similar to a variable in a programming language. We can use variable later to reference the node while querying.
 * **Node labels**  are used to group similar nodes together by roles and types.
 * **Node properties** are in name-value pair and are required to provide additional information to our nodes.
 
 ![cypher3](https://user-images.githubusercontent.com/25837077/102724681-892f1000-4311-11eb-9ce4-d0f799c3b772.PNG)
+
                      Figure 1.3: Node variable, label, and property
