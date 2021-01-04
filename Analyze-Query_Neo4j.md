@@ -37,9 +37,8 @@ Here is a very high-level list of some of the best practices you should aim for 
 
 * Aggregate early in the query, rather than in the RETURN clause, if possible.
 
+* Use DISTINCT and LIMIT early in the query to reduce the number of rows processed.
+
+* Defer property access until you really need it.
+
 Source: https://neo4j.com/graphacademy/training-intro-40/15-using-query-best-practices/
-
-Use DISTINCT and LIMIT early in the query to reduce the number of rows processed.
-
-Defer property access until you really need it.
-
