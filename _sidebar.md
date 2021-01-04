@@ -8,3 +8,8 @@
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
 * [Research Question](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Research-Question)
 * [Graph DBs vs Relational DBs](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-DBs-as-a-Replacement-to-Relational-DBs.)
+
+## Hands-on Neo4j
+* [Constraints](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Constraints_Neo4j)
+* [Indexes](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Indexing_Neo4j)
+* [Analyze Query](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Analyze-Query_Neo4j)
