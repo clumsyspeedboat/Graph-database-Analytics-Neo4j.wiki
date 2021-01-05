@@ -242,4 +242,8 @@ Do this only after ALL data has been imported
 >     CREATE INDEX MovieTitleIndex ON (m:Movie) FOR (m.title);
 >     CREATE INDEX PersonNameIndex ON (p:Person) FOR (p.name)
 
- These indexes will make lookup of a Movie by title as well as lookup of a Person by name fast. These indexes are not unique indexes.
+These indexes will make a lookup of a Movie by title as well as a lookup of a Person by name fast. These indexes are not unique indexes.
+
+
+Source: https://neo4j.com/graphacademy/training-intro-40/17-using-load-csv-import/
+
