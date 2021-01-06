@@ -14,5 +14,5 @@
 * [Indexes](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Indexing_Neo4j)
 * [Analyze Query](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Analyze-Query_Neo4j)
 * Load Data:
-  * [LOAD-CSV]()
-  * [APOC]()
+  1. [LOAD-CSV]()
+  2. [APOC]()
