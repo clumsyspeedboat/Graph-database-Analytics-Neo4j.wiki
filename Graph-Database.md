@@ -20,7 +20,7 @@ Projects, where the importance of relations is equal to or more than the entitie
 
 
 ## Motivation
-To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective Dgraph databases.
+To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective graph databases.
 
 
 ## Comparison of Graph Database Models
