@@ -66,7 +66,7 @@ In the most general sense, a data model is a collection of conceptual tools used
 
 ### Resources
 
-[Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr 2012.](https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models)
-[ Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018.](https://www.scitepress.org/Papers/2018/69102/69102.pdf)
-[ Borislav Iordanov. HyperGraphDB: A generalized graph database. _In Web-Age Information Management_,  pages  25–36.  Springer  Berlin  Heidelberg,2010](https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database)
+1. [Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr 2012.](https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models)
+2. [ Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018.](https://www.scitepress.org/Papers/2018/69102/69102.pdf)
+3. [ Borislav Iordanov. HyperGraphDB: A generalized graph database. _In Web-Age Information Management_,  pages  25–36.  Springer  Berlin  Heidelberg,2010](https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database)
 
