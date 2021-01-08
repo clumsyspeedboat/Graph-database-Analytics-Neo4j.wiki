@@ -29,3 +29,7 @@ Unlike traditional databases, graph database does not have a standard querying l
 
 | Graph Database | Querying language | API |GUI |
 |----------------|-------------------|-----|----|
+|ArangoGraph|✓|✓|✓|
+|Neo4j|✓|✓|-|
+|AllegroGraph |✓|✓|✓|
+|HyperGraphDB|✓|✓|-|
