@@ -16,6 +16,8 @@ Projects, where the importance of relations is equal to or more than the entitie
 
 ****HyperGraphDB**** is a general-purpose, open-source based on directed Hypergraphs. It is useful for modeling data for Knowledge management, AI, and bio-informatic projects and also can be used as an embedded object-oriented database for Java projects of all sizes.
 
+****InfiniteGraph**** is a distributed graph database that is implemented in Java with core in c++ usually used in areas such as network management, healthcare, cybersecurity, Bioinformatics, and social networking.
+
 
 ## Motivation
 To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective Dgraph databases.
@@ -33,6 +35,8 @@ Unlike traditional databases, graph database does not have a standard querying l
 |Neo4j|✓|✓|-|
 |AllegroGraph |✓|✓|✓|
 |HyperGraphDB|-|✓|-|
+|InfiniteGraph|-|✓|-|
+
 
 ### Based on data storing and support for data storing
 To compare the databases from the perspective of data storing, we have considered main memory, external memory, and back-end storage as well as if the implementation of indexes is supported. Since the graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
@@ -45,24 +49,28 @@ To compare the databases from the perspective of data storing, we have considere
 |Neo4j|✓|✓|-|✓|
 |AllegroGraph |✓|✓|-|✓|
 |HyperGraphDB|✓|✓|-|✓|
+|InfiniteGraph|-|✓|-|✓|
 
 
 ### Based on the Data model.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
-| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
-|-----------|------|-------------|-----------|
-| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
+| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|InfiniteGraph|
+|-----------|------|-------------|-----------|-------|
+| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage||Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical
+model is object-oriented, so two classes are used to
+store the vertices and nodes of a base, BaseVertex
+and BaseEdge, respectively.|
 
 
 ## Key features
 
-| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
-|----------------|-------------------|-------------|--------|
-|1. Multimodel database (key-value pairs, graphs and JSON documents)|1. Single-model graph database and does not support any other data models.|1. Multi-model Document (JSON, JSON-LD) and Graph Database (RDF, OWL) |1. This Database mainly to store hypergraph not to generate them|
-|2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|
-|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |
-|4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|
+| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|InfiniteGraph|
+|----------------|-------------------|-------------|--------|---|
+|1. Multimodel database (key-value pairs, graphs and JSON documents)|1. Single-model graph database and does not support any other data models.|1. Multi-model Document (JSON, JSON-LD) and Graph Database (RDF, OWL) |1. This Database mainly to store hypergraph not to generate them|1. Muli-property-graph model|
+|2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|2.Transactions: Fully ACID|
+|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |for data security, backup such as online incremental backup and full restore is available|
+|4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|4. Traverser and graph navigation API, predicate language qualification, path pattern matching|
 
 
 
