@@ -32,4 +32,34 @@ Unlike traditional databases, graph database does not have a standard querying l
 |ArangoGraph|✓|✓|✓|
 |Neo4j|✓|✓|-|
 |AllegroGraph |✓|✓|✓|
-|HyperGraphDB|✓|✓|-|
+|HyperGraphDB|-|✓|-|
+
+### Based on data storing and support for data storing
+To compare the databases from the perspective of data storing, we have considered main memory, external memory, and back-end storage as well as if the implementation of indexes is supported. Since the graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
+
+
+
+| Graph Database | Main Memory| External Memory |Back-End Memory |Indexes|
+|----------------|-------------------|-------------|-------------|--------
+|ArangoGraph|✓|✓|-|✓|
+|Neo4j|✓|✓|-|✓|
+|AllegroGraph |✓|✓|-|✓|
+|HyperGraphDB|✓|✓|-|✓|
+
+
+### Based on the Data model.
+In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
+| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
+|----------------|-------------------|-------------|
+|Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc. |Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style|AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
+
+
+### Key features
+
+| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
+|----------------|-------------------|-------------|
+|  1.Multimodel database (key-value pairs, graphs and JSON documents)  |  2. Fully ACID  |      |
+|  3. Supports all basic security requirements |     |      |
+|  4.One declarative querying language for all data-models and supports Join operations  |     |      |
+|    |     |      |
+|    |     |      |
