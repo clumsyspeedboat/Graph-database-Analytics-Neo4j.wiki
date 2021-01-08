@@ -1,7 +1,7 @@
 # [Home](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki)
 
 ## Survey of Databases
-* [Graph DBs vs Relational DBs](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-DBs-as-a-Replacement-to-Relational-DBs.)
+* [Graph Databases vs Relational Databases](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-DBs-as-a-Replacement-to-Relational-DBs.)
 * [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
 
 ## Report on the Project
