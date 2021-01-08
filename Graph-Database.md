@@ -8,11 +8,11 @@ Projects, where the importance of relations is equal to or more than the entitie
 
 ## Current leading Graph Databases
 
-**ArangoDB** is a fully managed graph, multimodel database (key-value pairs, graphs, and JSON documents) that can be accessed with one declarative query language - AQL.  We can build high-performance applications and scale horizontally using all three data models to their full extent. 
+**ArangoDB** is a fully managed graph, multi-model database (key-value pairs, graphs, and JSON documents) that can be accessed with one declarative query language - AQL.  We can build high-performance applications and scale horizontally using all three data models to their full extent. 
 
-**Neo4j** is the leading Graph databases that use Cypher as its Quering language. It implements an Object-oriented API, includes NEO4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.
+**Neo4j** is the leading Graph databases that use Cypher as its Quering language. It implements an Object-oriented API, includes Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.
 
-**AllegroGraph** is a multimodel graph technology  (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. AllegroGraph uses efficient memory management in combination with disköbased storage and supports JSON, SPARQL, prolog rules for numerous client applications.
+**AllegroGraph** is a multimodel graph technology  (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. AllegroGraph uses efficient memory management in combination with disk-based storage and supports JSON, SPARQL, prolog rules for numerous client applications.
 
 ****HyperGraphDB**** is a general-purpose, open-source based on directed Hypergraphs. It is useful for modeling data for Knowledge management, AI, and bio-informatic projects and also can be used as an embedded object-oriented database for Java projects of all sizes.
 
@@ -55,7 +55,7 @@ In the most general sense, a data model is a collection of conceptual tools used
 | Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
 
 
-### Key features
+## Key features
 
 | ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
 |----------------|-------------------|-------------|--------|
@@ -63,3 +63,10 @@ In the most general sense, a data model is a collection of conceptual tools used
 |2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|
 |3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|2. Can be considered as industry’s most secure graph database with triple attributes     |     -      |
 |4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|
+
+### Resources
+
+[Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr 2012.](https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models)
+[ Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018.](https://www.scitepress.org/Papers/2018/69102/69102.pdf)
+[ Borislav Iordanov. HyperGraphDB: A generalized graph database. _In Web-Age Information Management_,  pages  25–36.  Springer  Berlin  Heidelberg,2010](https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database)
+
