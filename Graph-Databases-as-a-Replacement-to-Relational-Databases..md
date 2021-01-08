@@ -1,7 +1,7 @@
 ### Vision: 
 Graph Databases are not new - sites like LinkedIn and Facebook are based on highly connected data that is not managed on traditional RDBMS (Relational Database Management System) infrastructure. Graph DB technology is being rapidly commoditized with platforms like Neo4J and OrientDB leading the way. It is believed they will become a new defacto standard in developing all sorts of business and online applications once the inertia of 30+ years of RDBMS thinking is slowly broken down.
 
-### Graph DBs. In Comparison to Relational DBs.:
+### Graph Databases. In Comparison to Relational Databases.:
 Often asked what a graph database is - the ideal way to store highly connected data - most people just shrug and say that was solved years ago with the RDBMS platforms - they have 'Relational' in the name after all, right there as the first letter of the acronym! This post is an attempt to explain what makes them a better choice for many applications.
 
 Firstly let's take a look at an example. Say you have a permissioning service that manages permissions for various systems grouped by roles which in turn have a list of functions. In a relational model, we may end up with a table for 'System', 'Role', 'Function', and 'Person' with additional join tables for 'Role_Function' and 'Person_Role'. A typical query of this model would be to determine which functions Person 'A' has permissions for Application 'X'. The most basic TSQL implementation would be something like
@@ -32,7 +32,7 @@ With graph technology comes new querying languages/syntaxes. Neo4J provides a ve
 > MATCH (:System {Name:"X"})-->(r:Role)-[*]->(f:Function), (p:Person {Name:"A"})-[*]->(r) RETURN DISTINCT f
 <br />
 
-### Benefits of R-DBs.
+### Benefits of Relational Databases.
 
 * One of the obvious benefits of graph DBs is the types of queries that are easily supported and often DO NOT require changing even for changes to the graph structure itself. Greatly speeding up development time.
 
@@ -42,7 +42,7 @@ With graph technology comes new querying languages/syntaxes. Neo4J provides a ve
 
 * Deployment of changes is also simplified. Though there are gotchas to look out for with the lack of a schema is driven model you are free to add and remove nodes and relationships dynamically meaning you could re-organize the structure of the graph in a live environment.
 
-### Dis-advantages of graph DBs.:
+### Dis-advantages of graph Databases.:
 
 * Most obvious is the lack of mainstream support. Graph technology is new and untrusted in both enterprise architect and development worlds. This will change over time as exposure increases.
 
@@ -51,10 +51,6 @@ With graph technology comes new querying languages/syntaxes. Neo4J provides a ve
 * There are some applications where a 'good old' RDBMS is still more suitable. Any application with serious aggregation/number crunching requirements or where the structure of the information is very static, not highly related, nor subject to frequent change is probably still going to be developed using an RDBMS backend. 
 
 * Reporting requirements are also probably better suited to a properly structured reporting cube maintained separately from the graph. This is actually true of systems running on an RDBMS but since TSQL can aggregate data well often reporting and transactional requirements are supported by a single DB. If you are a reporting purist in some ways this is another benefit of the Graph DB as it forces us to think about the reporting requirements separately from the transactional requirements of the system.
-
-### Neo4j:
-
-the self-proclaimed worlds leading Graph DB has a free community edition and a fantastic query language in Cypher. Beware of the 'Oracle' like license model for enterprise implementations though. The site includes some great intro information and links to graph DB examples, demos, and tutorials.
 
 ## Criteria to compare the graph database with other databases including RDBMS
 
