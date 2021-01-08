@@ -6,7 +6,7 @@ The changing requirements of the current applications domains which traditional 
 
 Projects, where the importance of relations is equal to or more than the entities such as Biology, Web mining, Semantic web resulted in Graph databases to flourish and gave rise to numerous powerful Graph databases technology that is currently available in the market.
 
-### Current leading Graph Databases
+## Current leading Graph Databases
 
 **ArangoDB** is a fully managed graph, multimodel database (key-value pairs, graphs, and JSON documents) that can be accessed with one declarative query language - AQL.  We can build high-performance applications and scale horizontally using all three data models to their full extent. 
 
@@ -17,11 +17,11 @@ Projects, where the importance of relations is equal to or more than the entitie
 ****HyperGraphDB**** is a general-purpose, open-source based on directed Hypergraphs. It is useful for modeling data for Knowledge management, AI, and bio-informatic projects and also can be used as an embedded object-oriented database for Java projects of all sizes.
 
 
-### Motivation
+## Motivation
 To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to know the key features, advantages, disadvantages, system requirements of the current Graph databases as well as technology related to it.
 
 
-### Comparison of Graph Database Models
+## Comparison of Graph Database Models
 
 #### Based on whether a graph database implements database language, API, and GUI.
 Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs.
@@ -40,7 +40,7 @@ To compare the databases from the perspective of data storing, we have considere
 
 
 | Graph Database | Main Memory| External Memory |Back-End Memory |Indexes|
-|----------------|-------------------|-------------|-------------|--------
+|----------------|-------------------|-------------|-------------|--------|
 |ArangoGraph|✓|✓|-|✓|
 |Neo4j|✓|✓|-|✓|
 |AllegroGraph |✓|✓|-|✓|
@@ -49,9 +49,10 @@ To compare the databases from the perspective of data storing, we have considere
 
 ### Based on the Data model.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
+
 | ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
 |----------------|-------------------|-------------|
-|Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc. |Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style|AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
+| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
 
 
 ### Key features
