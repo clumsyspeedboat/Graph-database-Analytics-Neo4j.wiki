@@ -57,10 +57,7 @@ In the most general sense, a data model is a collection of conceptual tools used
 
 | ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|InfiniteGraph|
 |-----------|------|-------------|-----------|-------|
-| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage||Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical
-model is object-oriented, so two classes are used to
-store the vertices and nodes of a base, BaseVertex
-and BaseEdge, respectively.|
+| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical model is object-oriented, so two classes are used to store the vertices and nodes of a base, BaseVertex and BaseEdge, respectively.|
 
 
 ## Key features
@@ -69,11 +66,44 @@ and BaseEdge, respectively.|
 |----------------|-------------------|-------------|--------|---|
 |1. Multimodel database (key-value pairs, graphs and JSON documents)|1. Single-model graph database and does not support any other data models.|1. Multi-model Document (JSON, JSON-LD) and Graph Database (RDF, OWL) |1. This Database mainly to store hypergraph not to generate them|1. Muli-property-graph model|
 |2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|2.Transactions: Fully ACID|
-|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |for data security, backup such as online incremental backup and full restore is available|
+|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |3. for data security, backup such as online incremental backup and full restore is available|
 |4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|4. Traverser and graph navigation API, predicate language qualification, path pattern matching|
 
+In the paper written by Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  AllegroGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB, each of the databases were compared on the basis of the most crucial features that need to be considered. The features were as follows:
+
+* **Flexible Schema** to be able to add, delete, and alter new nodes, vertices, edges with ease.
+
+* ** Query Language** language to query the nodes
 
 
+* **Sharding:** a large dataset can be broken up and
+distributed across a number of (typically
+replicated) shards; 
+
+
+* **Backups:** Functions for performing data backup and restoring the data in case of loss.
+
+* **Multimodel:** support more than one database model.(graph, document, key-value)
+
+
+* **Multi Architecture:** Structual decision differs depending on which graph database we choose.
+
+
+* **Scalability** adapt easily to growing performance and storage need
+
+* **Cloud Ready** designed to work
+
+
+In the research paper, Five Likert scales from O to 4 are used to evaluate each database in which 4 means that the feature is fully implemented, 1 means the feature is underdeveloped and 0 means the feature is unavailable.
+
+Great: 4 points; Good: 3 points; Average/Normal: 2
+points; Bad: 1 point; Does not support: 0 points. 
+
+![1](https://user-images.githubusercontent.com/25837077/104062848-7f574900-51fb-11eb-8b30-4a600f5bfae0.PNG)
+
+Through the analysis, Neo4j came out as one of the best options to choose for graph database as the most important features like Query language, flexible schema, and backup was well implemented. Neo4j is simple and has a powerful query language. 
+
+One of the major drawbacks of Neo4j was that it is a single-model graph database and doesn't support sharding. Neo4j also have some limitation on the number of nodes, relationship and properties.
 
 ### Resources
 
