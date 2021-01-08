@@ -71,9 +71,9 @@ In the most general sense, a data model is a collection of conceptual tools used
 
 In the paper written by Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  AllegroGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB, each of the databases were compared on the basis of the most crucial features that need to be considered. The features were as follows:
 
-* **Flexible Schema** to be able to add, delete, and alter new nodes, vertices, edges with ease.
+* **Flexible Schema:** to be able to add, delete, and alter new nodes, vertices, edges with ease.
 
-* ** Query Language** language to query the nodes
+* **Query Language:** language to query the nodes
 
 
 * **Sharding:** a large dataset can be broken up and
@@ -86,12 +86,12 @@ replicated) shards;
 * **Multimodel:** support more than one database model.(graph, document, key-value)
 
 
-* **Multi Architecture:** Structual decision differs depending on which graph database we choose.
+* **Multi Architecture:** Structural decision differs depending on which graph database we choose.
 
 
 * **Scalability** adapt easily to growing performance and storage need
 
-* **Cloud Ready** designed to work
+* **Cloud Ready:** designed to work on cloud.
 
 
 In the research paper, Five Likert scales from O to 4 are used to evaluate each database in which 4 means that the feature is fully implemented, 1 means the feature is underdeveloped and 0 means the feature is unavailable.
