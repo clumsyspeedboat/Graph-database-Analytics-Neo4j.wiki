@@ -23,7 +23,7 @@ To determine the most suitable graph database to be for the clinical knowledge g
 
 ## Comparison of Graph Database Models
 
-#### Based on whether a graph database implements database language, API, and GUI.
+### Based on whether a graph database implements database language, API, and GUI.
 Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs.
 
 
