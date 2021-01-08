@@ -12,13 +12,13 @@ Projects, where the importance of relations is equal to or more than the entitie
 
 **Neo4j** is the leading Graph databases that use Cypher as its Quering language. It implements an Object-oriented API, includes Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.
 
-**AllegroGraph** is a multimodel graph technology  (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. AllegroGraph uses efficient memory management in combination with disk-based storage and supports JSON, SPARQL, prolog rules for numerous client applications.
+**AllegroGraph** is a multimodel graph technology (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. AllegroGraph uses efficient memory management by combining disk-based storage which allows it to deal with up to a billion nodes. AllegroGraph provides an architecture through the REST protocol, which consists of a coordinated set of constraints, applied to components, connectors, and data elements within a distributed system. 
 
 ****HyperGraphDB**** is a general-purpose, open-source based on directed Hypergraphs. It is useful for modeling data for Knowledge management, AI, and bio-informatic projects and also can be used as an embedded object-oriented database for Java projects of all sizes.
 
 
 ## Motivation
-To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to know the key features, advantages, disadvantages, system requirements of the current Graph databases as well as technology related to it.
+To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective Dgraph databases.
 
 
 ## Comparison of Graph Database Models
@@ -61,8 +61,11 @@ In the most general sense, a data model is a collection of conceptual tools used
 |----------------|-------------------|-------------|--------|
 |1. Multimodel database (key-value pairs, graphs and JSON documents)|1. Single-model graph database and does not support any other data models.|1. Multi-model Document (JSON, JSON-LD) and Graph Database (RDF, OWL) |1. This Database mainly to store hypergraph not to generate them|
 |2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|
-|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|2. Can be considered as industry’s most secure graph database with triple attributes     |     -      |
+|3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |
 |4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|
+
+
+
 
 ### Resources
 
