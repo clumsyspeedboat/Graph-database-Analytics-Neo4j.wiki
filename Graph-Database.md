@@ -51,14 +51,14 @@ To compare the databases from the perspective of data storing, we have considere
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
 | ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
-|----------------|-------------------|-------------|
+|------- -----|------|-------------|-----------|
 | Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|
 
 
 ### Key features
 
 | ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|
-|----------------|-------------------|-------------|
+|----------------|-------------------|-------------|--------|
 |1.Multimodel database (key-value pairs, graphs and JSON documents)|1.Single-model graph database and does not support any other data models.|1. Multi-model Document (JSON, JSON-LD) and Graph Database (RDF, OWL) |1. This Database mainly to store hypergraph not to generate them|
 |2. Fully ACID  |2.It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2.Support transactional ACID property.   |2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|
 |3. Supports all basic security requirements  |3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist    |2. Can be considered as industry’s most secure graph database with triple attributes     |-|
