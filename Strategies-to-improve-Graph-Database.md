@@ -49,5 +49,5 @@ Though Graph database outperforms traditional database in Big Data analysis ther
 1. Pokorný, J.
 Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
-2.Gubichev, A. Query Processing and Optimization in Graph Databases 2015. https://www.semanticscholar.org/paper/Query-Processing-and-Optimization-in-Graph-Gubichev/575c8ee3782f37dd0e7df8b9f3161ae3e7783b1c
+2. Gubichev, A. Query Processing and Optimization in Graph Databases 2015. https://www.semanticscholar.org/paper/Query-Processing-and-Optimization-in-Graph-Gubichev/575c8ee3782f37dd0e7df8b9f3161ae3e7783b1c
 
