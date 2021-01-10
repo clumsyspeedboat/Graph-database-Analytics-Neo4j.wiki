@@ -23,7 +23,7 @@ Projects, where the importance of relations is equal to or more than the entitie
 To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective graph databases.
 
 
-## Comparison of Graph Database Models [1][2][3]
+## Comparison of Graph Database Models 
 
 ### Based on whether a graph database implements database language, API, and GUI.
 Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs.
@@ -93,6 +93,8 @@ In the most general sense, a data model is a collection of conceptual tools used
 |2.Fully ACID   |2. It supports full ACID(Atomicity, Consistency, Isolation and Durability) rule |2. Support transactional ACID property.|2. HyperGraphDB is Atomic, Consistent, and Isolated but not Durable|2.Transactions: Fully ACID|
 |3. Supports all basic security requirements|3. To ensure the data security neo4j has: Securing extensions, SSL framework, Credentials handling in Neo4j Browser, Security checklist|3. Can be considered as industry’s most secure graph database with triple-level security with security filters |     -      |3. for data security, backup such as online incremental backup and full restore is available|
 |4. One declarative querying language for all data-models and supports Join operations    |4. Neo4j supports all basic CRUD operations with procedures that can extend the ability of querying.    |4. Optimized for complex semantic queries such as Geospatial, social networking and temporal. FedShard™ Speeds Complex Queries|4. They support three types of queries: graph traversals, predicate matching, and pattern matching over graph structures. Traversals are deﬁned in terms of iterator APIs|4. Traverser and graph navigation API, predicate language qualification, path pattern matching|
+[4][5][6][7][8][9]
+
 
 
 In the paper written by Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  AllegroGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB, each of the databases were compared on the basis of the most crucial features that need to be considered. The features were as follows:
@@ -126,11 +128,11 @@ Great: 4 points; Good: 3 points; Average/Normal: 2
 points; Bad: 1 point; Does not support: 0 points. 
 
 ![1](https://user-images.githubusercontent.com/25837077/104062848-7f574900-51fb-11eb-8b30-4a600f5bfae0.PNG)
-[4][5][6][7][8][9]
+
 
 Through the analysis, Neo4j came out as one of the best options to choose for graph database as the most important features like Query language, flexible schema, and backup was well implemented. Neo4j is simple and has a powerful query language. 
 
-One of the major drawbacks of Neo4j was that it is a single-model graph database and doesn't support sharding. Neo4j also have some limitation on the number of nodes, relationship and properties.
+One of the major drawbacks of Neo4j was that it is a single-model graph database and doesn't support sharding. Neo4j also have some limitation on the number of nodes, relationship and properties.[2]
 
 ### Resources
 
