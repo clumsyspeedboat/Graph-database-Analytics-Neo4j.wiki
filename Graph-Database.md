@@ -23,7 +23,7 @@ Projects, where the importance of relations is equal to or more than the entitie
 To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective graph databases.
 
 
-## Comparison of Graph Database Models
+## Comparison of Graph Database Models [1][2][3]
 
 ### Based on whether a graph database implements database language, API, and GUI.
 Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs.
