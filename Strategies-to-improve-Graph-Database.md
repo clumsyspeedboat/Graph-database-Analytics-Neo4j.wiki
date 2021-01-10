@@ -24,5 +24,5 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 # Sources
 1. Pokorný, J.
 Graph Databases: Their Power and Limitations 
-Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 (https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations)
+Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
 
