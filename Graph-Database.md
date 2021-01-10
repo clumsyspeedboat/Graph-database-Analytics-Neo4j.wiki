@@ -127,5 +127,11 @@ One of the major drawbacks of Neo4j was that it is a single-model graph database
 1. Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
 2. Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
 3.  Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
-
+4. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
+5. "ArangoDB," https://www.arangodb.com/features-may-2018/
+6. “Infinitegraph,” http://infinitegraph.com/.
+7. “Neo4j,” http://neo4j.org/.
+8. “HyperGraphDB,” http://www.hypergraphdb.org/.
+9. B. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 25–36.
+  
 
