@@ -21,6 +21,30 @@ all desired operations while representing data derived from relational models, f
 Most graph databases lack GUI  to quickly add new nodes, set labels, set properties and relationships with a click.
 
 
+According to the paper written by Andrey Gubichev on Query Processing and Optimization in Graph Databases, the problem related to the graph databases has been broadly classified into classes.
+
+First-class problem is concerned with:
+* How to store and index graphs efficiently?
+* How to support declarative query and transaction?
+* How to efficiently perform Data cleaning, Data Integration and how to utilize the modern hardware trends etc.
+
+Second-class (Graph analytics) problem deals with:
+* how to support a specific graph algorithm over a very large graph.
+
+
+## So what can be done to Improve the Graph database?
+
+Though Graph database outperforms traditional database in Big Data analysis there is still room for improvement when it comes to optimization of a graph database. 
+
+
+
+
+
+
+
+
+
+
 # Sources
 1. Pokorný, J.
 Graph Databases: Their Power and Limitations 
