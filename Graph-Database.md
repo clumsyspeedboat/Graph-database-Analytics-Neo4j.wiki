@@ -31,16 +31,33 @@ Unlike traditional databases, graph database does not have a standard querying l
 
 | Graph Database | Querying language | API |GUI |
 |----------------|-------------------|-----|----|
-|ArangoGraph|✓|✓|✓|
-|Neo4j|✓|✓|-|
-|AllegroGraph |✓|✓|✓|
-|HyperGraphDB|-|✓|-|
-|InfiniteGraph|-|✓|-|
+|ArangoGraph|AQL|JAVA|✓|
+|Neo4j|Cypher|✓|JAVA|
+|AllegroGraph |SPARQL|Java, Python, C#, Ruby, Perl, Lisp, Clojure/Scala|✓|
+|HyperGraphDB|SQL styled|JAVA|-|
+|InfiniteGraph|GREMLIN|JAVA|-|
+
+
+### Based on the type of graph supported
+
+Simple graphs are defined as a set of nodes
+(or vertices) connected by edges. A Hypergraph can have an edge to relate an arbitrary set of nodes (called
+a hyperedge). Attributed graphs
+are graphs where nodes and edges can contain attributes for
+describing their properties
+
+| Graph Database | Graph Type | 
+|----------------|------------|
+|ArangoGraph|Attributed graph|
+|Neo4j|Attributed graph|
+|AllegroGraph |Simple Graph, Hypergraph|
+|HyperGraphDB|Hypergraphs|
+|InfiniteGraph| Attributed graphs|
+
 
 
 ### Based on data storing and support for data storing
 To compare the databases from the perspective of data storing, we have considered main memory, external memory, and back-end storage as well as if the implementation of indexes is supported. Since the graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
-
 
 
 | Graph Database | Main Memory| External Memory |Back-End Memory |Indexes|
