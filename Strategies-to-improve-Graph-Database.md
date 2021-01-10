@@ -11,7 +11,7 @@ According to the paper written by Andrey Gubichev on Query Processing and Optimi
 * How to support declarative query and transaction?
 * How to efficiently perform Data cleaning, Data Integration and how to utilize the modern hardware trends etc.
 
-**Second-class **(Graph analytics) problem deals with:
+**Second-class** (Graph analytics) problem deals with:
 * how to support a specific graph algorithm over a very large graph.
 
 ## Some existing issues that also need to be considered are listed below.
