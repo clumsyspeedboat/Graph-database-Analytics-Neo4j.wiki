@@ -3,6 +3,7 @@
 ## Survey of Databases
 * [Graph Databases vs Relational Databases](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-DBs-as-a-Replacement-to-Relational-DBs.)
 * [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
+* [Strategies to improve Graph Database]
 
 ## Report on the Project
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
