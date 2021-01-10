@@ -71,9 +71,8 @@ From above we can conclude that the choice of databases depends on the type of d
 
 
 
-> **source:**
-1. https://www.linkedin.com/pulse/graph-databases-replace-rdbms-technologies-graham-pearson
-
+# Sources
+1. Graham Pearson.graph-databases-replace-rdbms-technologies.https://www.linkedin.com/pulse/graph-databases-replace-rdbms-technologies-graham-pearson
 2. Angles, R., A Comparison of Current Graph Database Models,_2012 IEEE 28th International Conference on Data Engineering Workshops_, IEEE, 2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
 
 3. Vicknair, C.; Macias, M.; Zhao, Z.; Nan, X.; Chen, Y. & Wilkins, D.
