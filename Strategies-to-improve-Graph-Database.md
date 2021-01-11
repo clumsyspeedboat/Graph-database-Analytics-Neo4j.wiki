@@ -10,7 +10,6 @@ According to the paper written by Andrey Gubichev on Query Processing and Optimi
 
 [2]
 
-## Some existing issues that also need to be considered are listed below.
 
 ### Functionality restriction
 
