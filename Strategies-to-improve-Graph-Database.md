@@ -1,18 +1,14 @@
 # Strategies to Improve Graph Database
 
-Though the strength of graph databases such as performance, efficiency and scalability has made graph databases a needed tool to deal with interconnected data such as social networking ,BioInformatic, some inadequacy in graph databases has come as a hindrance in its way of completely replacing traditional databases.
+Though the strength of graph databases such as performance, efficiency and scalability has made graph databases a needed tool to deal with interconnected data such as social networking, BioInformatic, some inadequacy in graph databases has come as a hindrance in its way of completely replacing traditional databases.
 Problems like lack of standard querying language, incapability to efficiently represent all desired operations while representing data 
 derived from relational models and fewer qualified developers in the job market than the SQL developers have proven to be a huge limitation to obtain a state of art in graph databases.
 
 According to the paper written by Andrey Gubichev on Query Processing and Optimization in Graph Databases, the problem related to the graph databases can be broadly classified into two classes.
 
-**First-class** problem is concerned with:
-* How to store and index graphs efficiently?
-* How to support declarative query and transaction?
-* How to efficiently perform Data cleaning, Data Integration and how to utilize the modern hardware trends etc.
+![Database problems](https://user-images.githubusercontent.com/57228346/104141575-c5590c00-53b7-11eb-9c3e-5b7877c17bc3.png)
 
-**Second-class** (Graph analytics) problem deals with:
-* how to support a specific graph algorithm over a very large graph.
+[2]
 
 ## Some existing issues that also need to be considered are listed below.
 
@@ -50,4 +46,3 @@ Though Graph database outperforms traditional database in Big Data analysis ther
 Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
 2. Gubichev, A. Query Processing and Optimization in Graph Databases 2015. https://www.semanticscholar.org/paper/Query-Processing-and-Optimization-in-Graph-Gubichev/575c8ee3782f37dd0e7df8b9f3161ae3e7783b1c
-
