@@ -134,6 +134,22 @@ Through the analysis, Neo4j came out as one of the best options to choose for gr
 
 One of the major drawbacks of Neo4j was that it is a single-model graph database and doesn't support sharding. Neo4j also have some limitation on the number of nodes, relationship and properties.[2]
 
+### Functionality restriction
+
+1. Most commercial graph databases do not have a declarative query interface which ultimately means the graph database lacks query optimization abilities.
+2. Most graph database does not have distributed data management which means the functionality to partition and distribute data in networks is not supported
+3. Often graph model is restricted as possibilities of data schema and constraints definition are restricted resulting in data inconsistencies
+4. They support a procedure which sequentially writes data from multiple buffers to a single data stream or reads data from a data stream to multiple buffers ie. most database does not support horizontal scaling
+
+### Other limitation
+1. In most graph databases, It is difficult to efficiently extract a graph from non-graph data stores.
+2. Since most real-world graphs are very dynamic and generate large volumes of data at a rapid rate, it is challenging to store the historical trace compactly and efficiently execute the queries at the same time.
+3. The low latency query execution is more prioritized in current graph databases over high-throughput data analytics.
+4. Parallelisation is crucial in the context of big graphs so that the data can be handled efficiently by one server however only few graph databases have proper implementation of parallelization.
+5. Graph databases are inefficient if the graph datasets to query are heterogeneity, incompleteness, and inconsistency.
+Most graph databases lack GUI  to quickly add new nodes, set labels, set properties and relationships with a click.
+
+
 ### Resources
 
 1. Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
