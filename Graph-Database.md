@@ -103,9 +103,8 @@ To compare the databases from the perspective of data storing, we have considere
 ### Based on the Data model.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
-| ArangoGraph | Neo4j| AllegroGraph |OrientDB|Amazo 
- Neptune|DataStax|HyperGraphDB|InfiniteGraph|
-|-----------|------|-------------|-----------|-------|------|-------------|-----------|
+| ArangoGraph | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
+|-----------|------|-------|-----------|-------|------|-------|----|
 | Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data||||Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical model is object-oriented, so two classes are used to store the vertices and nodes of a base, BaseVertex and BaseEdge, respectively.|
 
 
@@ -137,16 +136,11 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 2. “Neo4j,” http://neo4j.org/.
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
-4. 
-5. 
-6. “Infinitegraph,” http://infinitegraph.com/.
-7. 
-8. 
-9. 
+5.
+6. 
+7. “Infinitegraph,” http://infinitegraph.com/.
 
-B. 
-  
- Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
+8. Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
 
-Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
-Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
+9. Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
+10. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
