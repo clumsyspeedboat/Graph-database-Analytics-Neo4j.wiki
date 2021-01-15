@@ -103,9 +103,10 @@ To compare the databases from the perspective of data storing, we have considere
 ### Based on the Data model.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
-| ArangoGraph | Neo4j| AllegroGraph |HyperGraphDB|InfiniteGraph|
-|-----------|------|-------------|-----------|-------|
-| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data|Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical model is object-oriented, so two classes are used to store the vertices and nodes of a base, BaseVertex and BaseEdge, respectively.|
+| ArangoGraph | Neo4j| AllegroGraph |OrientDB|Amazo 
+ Neptune|DataStax|HyperGraphDB|InfiniteGraph|
+|-----------|------|-------------|-----------|-------|------|-------------|-----------|
+| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data||||Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical model is object-oriented, so two classes are used to store the vertices and nodes of a base, BaseVertex and BaseEdge, respectively.|
 
 
 
