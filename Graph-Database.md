@@ -82,13 +82,13 @@ In the most general sense, a data model is a collection of conceptual tools used
 
 | Graph Database | Data model| Graph type |
 |----------------|------------|-------------|
-| ArangoDB | Besides key-value store and document store, ArangoDB also supports graph store||
+| ArangoDB | Besides key-value store and document store, ArangoDB also supports graph store|Property Graph|
 | Neo4j|Neo4j uses a Graph data model |Property graph|
-|AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|||
-|OrientDB|Supports data models in graph, objects, documents as well as key/value|||
+|AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|Property Graph, Hypergraph|
+|OrientDB|Supports data models in graph, objects, documents as well as key/value||
 |Amazon Neptune| Supports graph models and RDF|Property graph|
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
-|InfiniteGraph|||
+|InfiniteGraph||Prperty graph|
 
 
 
@@ -110,7 +110,7 @@ Sharding is the ability of the database to break the large dataset into smaller 
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|
-|adb |neo |Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |---------|Network Management, Cyber Security, Bioinformatics|
+|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Recommendation,  Social network analysis|Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics|
 
 
 
