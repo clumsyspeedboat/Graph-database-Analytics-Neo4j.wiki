@@ -112,11 +112,15 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |InfiniteGraph|No |Yes|
 
 
-Usecase
+## Usecase
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|----|
-|adb |neo |* * Geo-temporal reasoning * Social network analysis|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|* Recommendation Engines * Fraud Detection * Knowledge Graphs * Drug Discovery |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
+|adb |neo | 1. Geo-temporal reasoning 
+2. Social network analysis|1. Fraud Detection 
+2. Network/IT operations 
+3. Graph search 
+4. Recommendation engines 5. Forensic Analysis|* Recommendation Engines * Fraud Detection * Knowledge Graphs * Drug Discovery |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
