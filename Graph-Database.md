@@ -29,10 +29,10 @@ In the upcoming section, we will be listing out the most frequently used and uni
 
 **HyperGraphDB**: It is a general-purpose, open-source graph database based on generalized Hypergraphs and has two-layered Architecture for data organization (Primitive storage layer and a model layer)[4]
 
-**OrientDB**: OrientDB is a distributed, multi-model graph database with the support for replication and is implemented in Java.
+**OrientDB**: OrientDB is a distributed, multi-model graph database that support schema-less, schema full, and schema-mixed modes.
 
 
-**Amazon Neptune**
+**Amazon Neptune**: A fully managed graph database that is fast, reliable and highly secure and simplifies the process of building and running applications with highly connected dataset.
 
 
 **DataStax**
@@ -72,7 +72,7 @@ To compare the databases from the perspective of data storing, we have considere
 |ArangoDB|✓|✓||✓|
 |Neo4j|✓|✓|✓|✓|
 |AllegroGraph |✓|✓|✓|✓|
-|OrientDB|||||
+|OrientDB|✓|✓|✓|✓|
 |Amazon Neptune|✓|✓|✓|✓|
 |DataStax|||||
 |HyperGraphDB|✓|✓||✓|
