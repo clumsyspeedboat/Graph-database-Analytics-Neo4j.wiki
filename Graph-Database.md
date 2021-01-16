@@ -54,8 +54,8 @@ Unlike traditional databases, graph database does not have a standard querying l
 |----------------|-------------------|-----|----|
 |ArangoDB|AQL|JAVA|Only Web interface|
 |Neo4j|Cypher|JAVA|Only Web Interface|
-|AllegroGraph |SPARQL|Java, Python|✓|
-|OrientDB|SQL or GREMLIN|Java|only Web interface|
+|AllegroGraph |SPARQL|JAVA, Python|✓|
+|OrientDB|SQL or GREMLIN|JAVA|only Web interface|
 |Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
 |DataStax||||
 |HyperGraphDB|SQL styled|JAVA|-|
