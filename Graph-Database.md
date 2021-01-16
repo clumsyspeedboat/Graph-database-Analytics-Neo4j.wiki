@@ -15,8 +15,8 @@ To cope with new projects especially where the relations are as important as the
 Just like its name suggests, the Graph database stores the data as well as its relation in a graph-like structure which makes traversing highly connected and complex data faster and easier. Depending upon our application and requisite, there are plenty of graph databases we can choose from, with their own specialty and key features.
 
 
-Top Graph databases according to the internet search
-ArangoDB; Neo4J,OrientDB,AllegroGraph ,Amazon Neptune,DataStax,HyperGraphDB,InfiniteGraph,sones,Filament.
+## Top Graph databases according to the internet search
+ArangoDB, Neo4J,OrientDB,AllegroGraph,Amazon Neptune,DataStax,HyperGraphDB,InfiniteGraph,sones,Filament
 
 
 In the upcoming section, we will be listing out the most frequently used and unique graph databases and compare them as well.
@@ -29,15 +29,13 @@ In the upcoming section, we will be listing out the most frequently used and uni
 
 **HyperGraphDB**: It is a general-purpose, open-source graph database based on generalized Hypergraphs and has two-layered Architecture for data organization (Primitive storage layer and a model layer)[4]
 
-**OrientDB**: OrientDB is a distributed, multi-model graph database that support schema-less, schema full, and schema-mixed modes.
+**OrientDB**: OrientDB is a distributed, multi-model graph database that supports schema-less, schema full, and schema-mixed modes.[5]
 
 
-**Amazon Neptune**: A fully managed graph database that is fast, reliable and highly secure and simplifies the process of building and running applications with highly connected dataset.
+**Amazon Neptune**: A fully managed graph database that is fast, reliable, and highly secure and simplifies the process of building and running applications with highly connected dataset.[6]
 
 
-**DataStax**
-
-**InfiniteGraph** is a distributed graph database that is implemented in Java with core in c++ usually used in areas such as network management, healthcare, cybersecurity, Bioinformatics, and social networking.
+**InfiniteGraph** is a distributed graph database that is implemented in Java with core in c++ usually used in areas such as network management, healthcare, cybersecurity, Bioinformatics, and social networking.[7]
 
 
 ## Motivation
@@ -57,7 +55,6 @@ Unlike traditional databases, graph database does not have a standard querying l
 |AllegroGraph |SPARQL|JAVA, Python|✓|
 |OrientDB|SQL or GREMLIN|JAVA|only Web interface|
 |Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
-|DataStax||||
 |HyperGraphDB|SQL styled|JAVA|-|
 |InfiniteGraph|GREMLIN|JAVA|-|
 
@@ -74,7 +71,6 @@ To compare the databases from the perspective of data storing, we have considere
 |AllegroGraph |✓|✓|✓|✓|
 |OrientDB|✓|✓|✓|✓|
 |Amazon Neptune|✓|✓|✓|✓|
-|DataStax|||||
 |HyperGraphDB|✓|✓||✓|
 |InfiniteGraph|-|✓|✓|✓|
 
@@ -90,9 +86,8 @@ In the most general sense, a data model is a collection of conceptual tools used
 | Neo4j|Neo4j uses a Graph data model |Property graph|
 |AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|||
 |OrientDB|Supports data models in graph, objects, documents as well as key/value|||
-|Amazon Neptune| Supports graph models and RDF|
-|DataStax|||
-|HyperGraphDB|Support directed Hypergraph model|Hyphergraph||
+|Amazon Neptune| Supports graph models and RDF|Property graph|
+|HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
 |InfiniteGraph|||
 
 
@@ -107,16 +102,15 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
 |Amazon Neptune|No|Yes|
-|DataStax|||
-|HyperGraphDB||Not durable|
+|HyperGraphDB|No|Not durable|
 |InfiniteGraph|No |Yes|
 
 
 ## Usecase
 
-| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
+| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|----|
-|adb |neo |Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |------|-------|Network Management, Cyber Security, Bioinformatics|
+|adb |neo |Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |---------|Network Management, Cyber Security, Bioinformatics|
 
 
 
