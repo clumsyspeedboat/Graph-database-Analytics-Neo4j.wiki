@@ -116,11 +116,7 @@ Sharding is the ability of the database to break the large dataset into smaller 
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|----|
-|adb |neo | 1. Geo-temporal reasoning 
-2. Social network analysis|1. Fraud Detection 
-2. Network/IT operations 
-3. Graph search 
-4. Recommendation engines 5. Forensic Analysis|* Recommendation Engines * Fraud Detection * Knowledge Graphs * Drug Discovery |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
+|adb |neo | 1. Geo-temporal reasoning 2. Social network analysis|1. Fraud Detection 2. Network/IT operations 3. Graph search 4. Recommendation engines 5. Forensic Analysis|* Recommendation Engines * Fraud Detection * Knowledge Graphs * Drug Discovery |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
@@ -149,8 +145,6 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 5."Amazon Neptune" https://aws.amazon.com/neptune/
 6. 
 7. “Infinitegraph,” http://infinitegraph.com/.
-
 8. Renzo  Angles.   A  comparison  of  current  graph  database  models.  _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
-
 9. Diogo Fernandes and Jorge Bernardino. Graph databases comparison:  Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
 10. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
