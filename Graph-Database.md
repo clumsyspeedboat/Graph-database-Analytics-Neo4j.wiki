@@ -29,7 +29,7 @@ In the upcoming section, we will be listing out the most frequently used and uni
 
 **HyperGraphDB**: It is a general-purpose, open-source graph database based on generalized Hypergraphs and has two-layered Architecture for data organization (Primitive storage layer and a model layer)[4]
 
-**OrientDB**
+**OrientDB**: OrientDB is a distributed, multi-model graph database with the support for replication and is implemented in Java.
 
 
 **Amazon Neptune**
@@ -52,10 +52,10 @@ Unlike traditional databases, graph database does not have a standard querying l
 
 | Graph Database | Querying language | API |GUI |
 |----------------|-------------------|-----|----|
-|ArangoGraph|AQL|JAVA|✓|
-|Neo4j|Cypher|JAVA|-|
+|ArangoDB|AQL|JAVA|Web interface|
+|Neo4j|Cypher|JAVA|Web Interface|
 |AllegroGraph |SPARQL|Java, Python|✓|
-|OrientDB||||
+|OrientDB|SQL or GREMLIN||Web interface|
 |Amazon Neptune||||
 |DataStax||||
 |HyperGraphDB|SQL styled|JAVA|-|
@@ -72,7 +72,7 @@ describing their properties.
 
 | Graph Database | Graph Type | 
 |----------------|------------|
-|ArangoGraph|Attributed graph|
+|ArangoDB|Attributed graph|
 |Neo4j|Attributed graph|
 |AllegroGraph |Simple Graph, Hypergraph|
 |OrientDB||
@@ -88,7 +88,7 @@ To compare the databases from the perspective of data storing, we have considere
 
 | Graph Database | Main Memory| External Memory |Back-End Memory |Indexes|
 |----------------|-------------------|-------------|-------------|--------|
-|ArangoGraph|✓|✓|-|✓|
+|ArangoDB|✓|✓|-|✓|
 |Neo4j|✓|✓|-|✓|
 |AllegroGraph |✓|✓|-|✓|
 |OrientDB|||||
@@ -100,17 +100,34 @@ To compare the databases from the perspective of data storing, we have considere
 
 
 
-### Based on the Data model.
+### Based on the supported Data models.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
-| ArangoGraph | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
+| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
 |-----------|------|-------|-----------|-------|------|-------|----|
-| Besides key-value store and document store, ArangoDB also supports graph store. It supports operations including traversal (e.g. breadth-first search, depth-first search), shortest path, etc.| Neo4j uses a Graph data model. Data is represented using nodes and relationships which is stored with properties in key-value style | AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is standard formate for linked-data||||Each tuple is called an atom, which is either a node or an edge that points to multiple nodes or edges. This DBMS uses BerkeleyDB as its key-value storage|Labeled directed multigraph. An edge is a first-class entity with an identity independent of the vertices it connects.The physical model is object-oriented, so two classes are used to store the vertices and nodes of a base, BaseVertex and BaseEdge, respectively.|
+| Besides key-value store and document store, ArangoDB also supports graph store.| Neo4j uses a Graph data model.| AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is a standard format for linked-data|Supports data models in graph, objects, documents as well as key/value|||||
 
 
+Based on support for sharding, Acid Transactions,
+Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
+
+| Graph Database | Sharding| ACID|
+|----------------|------------|
+|ArangoGraph|Yes|Yes|
+|Neo4j|No|Yes|
+|AllegroGraph |Yes|Yes|
+|OrientDB|Yes|Yes|
+|Amazon Neptune||
+|DataStax||
+|HyperGraphDB||
+|InfiniteGraph|No |Yes|
 
 
+Usecase
 
+| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
+|-----------|------|* geo-temporal reasoning * Social network analysis|-----------|-------|------|-------|----|
+|-----------|------|-------|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|-------|------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
