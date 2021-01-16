@@ -112,22 +112,22 @@ Based on support for sharding, Acid Transactions,
 Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
 
 | Graph Database | Sharding| ACID|
-|----------------|------------|
+|----------------|------------|----|
 |ArangoGraph|Yes|Yes|
 |Neo4j|No|Yes|
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
-|Amazon Neptune||
-|DataStax||
-|HyperGraphDB||
+|Amazon Neptune|||
+|DataStax|||
+|HyperGraphDB|||
 |InfiniteGraph|No |Yes|
 
 
 Usecase
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
-|-----------|------|* geo-temporal reasoning * Social network analysis|-----------|-------|------|-------|----|
-|-----------|------|-------|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|-------|------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
+|------|----|-----|-----|------|-----|-----|----|
+| | |* geo-temporal reasoning * Social network analysis|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|-------|------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
