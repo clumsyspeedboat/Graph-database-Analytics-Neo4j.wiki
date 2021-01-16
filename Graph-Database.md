@@ -55,71 +55,60 @@ Unlike traditional databases, graph database does not have a standard querying l
 |ArangoDB|AQL|JAVA|Web interface|
 |Neo4j|Cypher|JAVA|Web Interface|
 |AllegroGraph |SPARQL|Java, Python|✓|
-|OrientDB|SQL or GREMLIN||Web interface|
-|Amazon Neptune||||
+|OrientDB|SQL or GREMLIN|Java|Web interface|
+|Amazon Neptune|SPARQL or GREMLIN|||
 |DataStax||||
 |HyperGraphDB|SQL styled|JAVA|-|
 |InfiniteGraph|GREMLIN|JAVA|-|
 
 
-### Based on the type of graph supported
-
-Simple graphs are defined as a set of nodes
-(or vertices) connected by edges. A Hypergraph can have an edge to relate an arbitrary set of nodes (called
-a hyperedge). Attributed graphs
-are graphs where nodes and edges can contain attributes for
-describing their properties.
-
-| Graph Database | Graph Type | 
-|----------------|------------|
-|ArangoDB|Attributed graph|
-|Neo4j|Attributed graph|
-|AllegroGraph |Simple Graph, Hypergraph|
-|OrientDB||
-|Amazon Neptune||
-|DataStax||
-|HyperGraphDB|Hypergraphs|
-|InfiniteGraph| Attributed graphs|
-
 
 ### Based on data storing and support for data storing
-To compare the databases from the perspective of data storing, we have considered main memory, external memory, and back-end storage as well as if the implementation of indexes is supported. Since graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
+To compare the databases from the perspective of data storing, we have considered main memory, external memory, and online backup as well as if the implementation of indexes is supported. Since graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
 
 
-| Graph Database | Main Memory| External Memory |Back-End Memory |Indexes|
-|----------------|-------------------|-------------|-------------|--------|
-|ArangoDB|✓|✓|-|✓|
-|Neo4j|✓|✓|-|✓|
-|AllegroGraph |✓|✓|-|✓|
+| Graph Database | Main Memory| External Memory |Online backup |Indexes|
+|----------------|------------|-------------|-------------|--------|
+|ArangoDB|✓|✓||✓|
+|Neo4j|✓|✓|✓|✓|
+|AllegroGraph |✓|✓|✓|✓|
 |OrientDB|||||
-|Amazon Neptune|||||
+|Amazon Neptune|✓|✓|✓|✓|
 |DataStax|||||
-|HyperGraphDB|✓|✓|-|✓|
-|InfiniteGraph|-|✓|-|✓|
+|HyperGraphDB|✓|✓||✓|
+|InfiniteGraph|-|✓|✓|✓|
 
 
 
 
-### Based on the supported Data models.
+### Based on the supported Data models and Graph type.
 In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
 
-| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
-|-----------|------|-------|-----------|-------|------|-------|----|
-| Besides key-value store and document store, ArangoDB also supports graph store.| Neo4j uses a Graph data model.| AllegroGraph is a closed source triplestore that is designed to store RDF triples, which is a standard format for linked-data|Supports data models in graph, objects, documents as well as key/value|||||
+| Graph Database | Data model| Graph type |
+|----------------|------------|-------------|
+| ArangoDB | Besides key-value store and document store, ArangoDB also supports graph store||
+| Neo4j|Neo4j uses a Graph data model |Property graph|
+|AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|||
+|OrientDB|Supports data models in graph, objects, documents as well as key/value|||
+|Amazon Neptune| Supports graph models and RDF|
+|DataStax|||
+|HyperGraphDB|Support directed Hypergraph model|Hyphergraph||
+|InfiniteGraph|||
+
 
 
 Based on support for sharding, Acid Transactions,
 Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
 
-| Graph Database | Sharding| ACID|
+| Graph Database | Sharding| ACID compliant|
 |----------------|------------|----|
 |ArangoGraph|Yes|Yes|
 |Neo4j|No|Yes|
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
-|Amazon Neptune|||
+|Amazon Neptune|No|Yes|
 |DataStax|||
-|HyperGraphDB|||
+|HyperGraphDB||Not durable|
 |InfiniteGraph|No |Yes|
 
 
@@ -127,7 +116,16 @@ Usecase
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|----|
-| | |* geo-temporal reasoning * Social network analysis|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|-------|------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
+|adb |neo |* Geo-temporal reasoning 
+* Social network analysis|* Fraud Detection 
+* Network/IT operations 
+* Graph search 
+* Recommendation engines 
+* Forensic Analysis|* Recommendation Engines
+* Fraud Detection
+* Knowledge Graphs
+* Drug Discovery
+* |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
@@ -153,7 +151,7 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 2. “Neo4j,” http://neo4j.org/.
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
-5.
+5."Amazon Neptune" https://aws.amazon.com/neptune/
 6. 
 7. “Infinitegraph,” http://infinitegraph.com/.
 
