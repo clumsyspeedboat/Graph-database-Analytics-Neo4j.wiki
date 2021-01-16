@@ -52,11 +52,11 @@ Unlike traditional databases, graph database does not have a standard querying l
 
 | Graph Database | Querying language | API |GUI |
 |----------------|-------------------|-----|----|
-|ArangoDB|AQL|JAVA|Web interface|
-|Neo4j|Cypher|JAVA|Web Interface|
+|ArangoDB|AQL|JAVA|Only Web interface|
+|Neo4j|Cypher|JAVA|Only Web Interface|
 |AllegroGraph |SPARQL|Java, Python|✓|
-|OrientDB|SQL or GREMLIN|Java|Web interface|
-|Amazon Neptune|SPARQL or GREMLIN|||
+|OrientDB|SQL or GREMLIN|Java|only Web interface|
+|Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
 |DataStax||||
 |HyperGraphDB|SQL styled|JAVA|-|
 |InfiniteGraph|GREMLIN|JAVA|-|
