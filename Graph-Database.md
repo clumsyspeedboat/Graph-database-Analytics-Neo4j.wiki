@@ -116,16 +116,7 @@ Usecase
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|DataStax|HyperGraphDB|InfiniteGraph|
 |------|----|-----|-----|------|-----|-----|----|
-|adb |neo |* Geo-temporal reasoning 
-* Social network analysis|* Fraud Detection 
-* Network/IT operations 
-* Graph search 
-* Recommendation engines 
-* Forensic Analysis|* Recommendation Engines
-* Fraud Detection
-* Knowledge Graphs
-* Drug Discovery
-* |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
+|adb |neo |* * Geo-temporal reasoning * Social network analysis|* Fraud Detection * Network/IT operations * Graph search * Recommendation engines * Forensic Analysis|* Recommendation Engines * Fraud Detection * Knowledge Graphs * Drug Discovery |------|-------|* Network Management *Cyber Security * Bioinformatics * fraud Detection|
 
 
 
