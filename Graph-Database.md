@@ -83,7 +83,7 @@ To compare the databases from the perspective of data storing, we have considere
 
 
 ### Based on the supported Data model.
-Data in a graph database can be model as a property graph, Hypergraph, or as Triple store. In Property graph model data is maintained as nodes, relations, and properties. What differentiates Property graph model from the simple graph model is that it allows relationships to have properties as well.
+Data in a graph database can be model as a property graph, Hypergraph, or as Triple store. In the Property graph model data is maintained as nodes, relations, and properties. What differentiates Property graph model from the simple graph model is that it allows relationships to have properties as well.
 
 Another frequently used data model is the Triple store model which is additionally called as RDF(Resource Description Framework). RDF allows data to be organized in a format named subject-predicate-object. Each element here (Subject, predicate, object) is stored independently as nodes and logically linked.
 
@@ -159,6 +159,7 @@ Generally, graph databases can be used in the area of Social network analyis, re
 4. Parallelisation is crucial in the context of big graphs so that the data can be handled efficiently by one server however only few graph databases have proper implementation of parallelization.
 5. Graph databases are inefficient if the graph datasets to the query are heterogeneity, incompleteness, and inconsistency.
 Most graph databases lack GUI  to quickly add new nodes, set labels, set properties and relationships with a click.
+[14]
 
 
 ### Resources
@@ -176,3 +177,5 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 11. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
 12. "OrientDB" https://orientdb.com/docs/3.0.x/studio/working-with-data/graph-editor/
 13.Infinite Graph. Meaningfull Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/
+14.Pokorný, J.Graph Databases: Their Power and Limitations 
+Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
