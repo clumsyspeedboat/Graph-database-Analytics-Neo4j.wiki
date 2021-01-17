@@ -23,7 +23,7 @@ In the upcoming section, we will be listing out the most frequently used and uni
 
 **ArangoDB**: It is a fully managed graph, multi-model database (key-value pairs, graphs, and JSON documents) that can be accessed with one declarative query language - AQL.  All three data models can be utilized and can be horizontally scaled to build highly efficient applications. [1]
 
-**Neo4j**: Often considered as the leading Graph databases, Neo4j is a Java implemented, open-sourced that uses Cypher as its Quering language. It implements an Object-oriented API, has Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.[2]
+**Neo4j**: Often considered as the leading Graph databases, Neo4j is Java implemented and open-sourced database specifically built to handle linked data that use Cypher as its Quering language. It implements an Object-oriented API, has Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.[2]
 
 **AllegroGraph**: AllegroGraph is a multimodel graph technology (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. Billions of nodes can be effectively handled by AllegroGraph using efficient memory management that has been combined with disk-based storage.[3]
 
