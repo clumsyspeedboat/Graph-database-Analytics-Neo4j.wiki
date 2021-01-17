@@ -64,9 +64,9 @@ Unlike traditional databases, graph database does not have a standard querying l
 To compare the databases from the perspective of data storing, we have considered main memory, external memory, and online backup as well as if the implementation of indexes is supported. Since graph databases deal with a huge amount of data, external memory storage can be considered as the main requirement.
 
 
-| Graph Database | Main Memory| External Memory |Online backup |Indexes|
+| Graph Database | Main Memory| External Memory |Backup |Indexes|
 |----------------|------------|-------------|-------------|--------|
-|ArangoDB|✓|✓||✓|
+|ArangoDB|✓|✓|✓|✓|
 |Neo4j|✓|✓|✓|✓|
 |AllegroGraph |✓|✓|✓|✓|
 |OrientDB|✓|✓|✓|✓|
@@ -85,14 +85,15 @@ In the most general sense, a data model is a collection of conceptual tools used
 | ArangoDB | Besides key-value store and document store, ArangoDB also supports graph store|Property Graph|
 | Neo4j|Neo4j uses a Graph data model |Property graph|
 |AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|Property Graph, Hypergraph|
-|OrientDB|Supports data models in graph, objects, documents as well as key/value||
+|OrientDB|Supports data models in graph, objects, documents as well as key/value|Property Graph|
 |Amazon Neptune| Supports graph models and RDF|Property graph|
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
-|InfiniteGraph||Prperty graph|
+|InfiniteGraph||Property graph|
 
 
 
-Based on support for sharding, Acid Transactions,
+### Based on support for sharding and if the database is acid compliant.
+
 Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
 
 | Graph Database | Sharding| ACID compliant|
