@@ -23,13 +23,13 @@ In the upcoming section, we will be listing out the most frequently used and uni
 
 **ArangoDB**: It is a fully managed graph, multi-model database (key-value pairs, graphs, and JSON documents) that can be accessed with one declarative query language - AQL.  All three data models can be utilized and can be horizontally scaled to build highly efficient applications. [1]
 
-**Neo4j**: Can be considered as the leading Graph databases that use Cypher as its Quering language. It implements an Object-oriented API, has Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.[2]
+**Neo4j**: Often considered as the leading Graph databases, Neo4j is a Java implemented, open-sourced that uses Cypher as its Quering language. It implements an Object-oriented API, has Neo4j BLoom for visual exploration, APOC procedures, and graph analytic algorithm libraries to extend the functionalities of Cypher.[2]
 
 **AllegroGraph**: AllegroGraph is a multimodel graph technology (employs a combination of document and graph technologies)with an elevated performance for highly complex and distributed data. Billions of nodes can be effectively handled by AllegroGraph using efficient memory management that has been combined with disk-based storage.[3]
 
-**HyperGraphDB**: It is a general-purpose, open-source graph database based on generalized Hypergraphs and has two-layered Architecture for data organization (Primitive storage layer and a model layer)[4]
+**HyperGraphDB**: It is a general-purpose, open-source graph database based on generalized Hypergraphs that effectively deal with complex and Large scale knowledge representation applications. [4]
 
-**OrientDB**: OrientDB is a distributed, multi-model graph database that supports schema-less, schema full, and schema-mixed modes.[5]
+**OrientDB**: OrientDB is a distributed, multi-model graph database that with combined the benefits of graph model and document model to give a highly scalable, top-performing operational database.[5]
 
 
 **Amazon Neptune**: A fully managed graph database that is fast, reliable, and highly secure and simplifies the process of building and running applications with highly connected dataset.[6]
