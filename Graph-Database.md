@@ -16,7 +16,7 @@ Just like its name suggests, the Graph database stores the data as well as its r
 
 
 ## Top Graph databases according to the internet search
-ArangoDB, Neo4J,OrientDB,AllegroGraph,Amazon Neptune,DataStax,HyperGraphDB,InfiniteGraph,sones,Filament
+ArangoDB, Neo4J,OrientDB,AllegroGraph,Amazon Neptune,DataStax,HyperGraphDB,InfiniteGraph,sones,Filament, Titan, GraphDB
 
 
 In the upcoming section, we will be listing out the most frequently used and unique graph databases and compare them as well.
@@ -35,8 +35,10 @@ In the upcoming section, we will be listing out the most frequently used and uni
 **Amazon Neptune**: A fully managed graph database that is fast, reliable, and highly secure and simplifies the process of building and running applications with highly connected dataset.[6]
 
 
-**InfiniteGraph** is a distributed graph database that is implemented in Java with core in c++ usually used in areas such as network management, healthcare, cybersecurity, Bioinformatics, and social networking.[7]
+**InfiniteGraph**: It is a distributed graph database that is implemented in Java with core in c++ usually utilized in areas such as network management, healthcare, cybersecurity, Bioinformatics, and social networking.[7]
 
+
+**TigerGraph**: TigerGraph is the self-proclaimed most scalable Graph Database for enterprises, that is was built for real-time big graph and designed to cope with a massive amount of data and supply real-time analytics. It is based on a Native parallel graph which overcomes the limitations of a general native graph by enabling faster data loading, faster execution of the graph algorithm as well as the real-time capability for streaming updates and insertion. [8]
 
 ## Motivation
 To determine the most suitable graph database to be for the clinical knowledge graph it is crucial to compare the databases based on the sets of common features in them. We will also be considering the key features of the respective graph databases.
@@ -50,13 +52,15 @@ Unlike traditional databases, graph database does not have a standard querying l
 
 | Graph Database | Querying language | API |GUI |
 |----------------|-------------------|-----|----|
-|ArangoDB|AQL|JAVA|Only Web interface|
-|Neo4j|Cypher|JAVA|Only Web Interface|
+|ArangoDB|AQL|JAVA|-|
+|Neo4j|Cypher|JAVA|-|
 |AllegroGraph |SPARQL|JAVA, Python|✓|
-|OrientDB|SQL or GREMLIN|JAVA|only Web interface|
+|OrientDB|SQL or GREMLIN|JAVA|-|
 |Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
 |HyperGraphDB|SQL styled|JAVA|-|
 |InfiniteGraph|GREMLIN|JAVA|-|
+|TigerGraph|GSQL|RESTful HTTP/JSON API|✓|
+
 
 
 
@@ -73,22 +77,30 @@ To compare the databases from the perspective of data storing, we have considere
 |Amazon Neptune|✓|✓|✓|✓|
 |HyperGraphDB|✓|✓||✓|
 |InfiniteGraph|-|✓|✓|✓|
+|TigerGraph|✓|✓|✓|✓|
 
 
 
 
-### Based on the supported Data models and Graph type.
-In the most general sense, a data model is a collection of conceptual tools used to model representations of real-world entities and the relations among these entities.
+### Based on the supported Data model.
+Data in a graph database can be model as a property graph, Hypergraph, or as Triple store. In Property graph model data is maintained as nodes, relations, and properties. What differentiates Property graph model from the simple graph model is that it allows relationships to have properties as well.
+
+Another frequently used data model is the Triple store model which is additionally called as RDF(Resource Description Framework). RDF allows data to be organized in a format named subject-predicate-object. Each element here (Subject, predicate, object) is stored independently as nodes and logically linked.
+
+Some Graph database also stores data as Hypergraphs where the links are often connected to any number of nodes enabling to model data in a more compact manner(reduces the complexity of a representation).[4]
+
+
 
 | Graph Database | Data model| Graph type |
 |----------------|------------|-------------|
 | ArangoDB | Besides key-value store and document store, ArangoDB also supports graph store|Property Graph|
-| Neo4j|Neo4j uses a Graph data model |Property graph|
+| Neo4j|Neo4j uses a Graph data model and Native graph storage|Property graph|
 |AllegroGraph | AllegroGraph is a closed source triplestore that is designed to store Resource Description Framework (RDF) triples, which is a standard format for linked-data|Property Graph, Hypergraph|
 |OrientDB|Supports data models in graph, objects, documents as well as key/value|Property Graph|
 |Amazon Neptune| Supports graph models and RDF|Property graph|
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
 |InfiniteGraph||Property graph|
+|TigerGraph|uses a Graph data model and Native graph storage|Property graph|
 
 
 
@@ -105,13 +117,19 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |Amazon Neptune|No|Yes|
 |HyperGraphDB|No|Not durable|
 |InfiniteGraph|No |Yes|
+|TigerGraph|Yes |Yes|
+
+Graph Visualization. A final factor here is one that is unique to graph databases: the ability to display
+a graph, either as an included capability or supported by a third party tool. A good visual display
+greatly aids in the interpretation of the data. How large a graph can be displayed, and how is the layout
+determined? Does the visualization system also support graph exploration or querying?
 
 
 ## Usecase
 
-| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|
-|------|----|-----|-----|------|-----|-----|
-|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Recommendation,  Social network analysis|Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics|
+| ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|TigerGraph|
+|------|----|-----|-----|------|-----|-----|-----|
+|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Recommendation,  Social network analysis|Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics|  fraud detection, customer 360, AI, and machine learning, Real-Time Monitoring and Control of Dynamic Networks, Internet of Things|
 
 
 
@@ -137,9 +155,10 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 2. “Neo4j,” http://neo4j.org/.
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
-5."Amazon Neptune" https://aws.amazon.com/neptune/
-6. “Infinitegraph,” http://infinitegraph.com/.
-7. 
-8. Renzo  Angles.   A  comparison  of  current  graph  database  models. _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
-9. Diogo Fernandes and Jorge Bernardino. Graph databases comparison: Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
-10. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
+5. "OrientDB"
+6."Amazon Neptune" https://aws.amazon.com/neptune/
+7. “Infinitegraph,” http://infinitegraph.com/.
+8. Yu Xu, Victor Lee, Mingxi Wu, Gaurav Deshpande, Alin Deutsch. Native Parallel Graphs: The Next Generation of Graph Database for Real-Time Deep Link Analytics, 2018. https://www.tigergraph.com/wp-content/uploads/2018/09/Native-Parallel-Graphs-The-Next-Generation-of-Graph-Database-for-Real-Time-Deep-Link-Analytics.pdf
+9. Renzo  Angles.   A  comparison  of  current  graph  database  models. _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
+10. Diogo Fernandes and Jorge Bernardino. Graph databases comparison: Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
+11. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
