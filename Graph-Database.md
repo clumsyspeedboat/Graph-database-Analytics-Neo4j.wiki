@@ -108,7 +108,7 @@ Some Graph database also stores data as Hypergraphs where the links are often co
 
 Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
 
-| Graph Database | Sharding| ACID compliant
+| Graph Database | Sharding| ACID-compliant
 |----------------|------------|----|
 |ArangoDB|Yes|Yes|
 |Neo4j|No|Yes|
@@ -127,20 +127,21 @@ To interpreter the data, good visualization is a critical component a graph data
 |ArangoDB|Graph Viewer included|
 |Neo4j|Neo4j Bloom included|
 |AllegroGraph |Uses Gruff's visualization capability via web browser|
-|OrientDB|Offers a graph editor to visualize and edit the graphs |
+|OrientDB|Offers a graph editor to visualize and edit the graphs or we can use a visual tool such as Gephi[12]|
 |Amazon Neptune|Allows visualization of graph using the Neptune Workbemch|
-|HyperGraphDB|No|
-|InfiniteGraph|No |
-|TigerGraph|Yes |
+|HyperGraphDB|Have to use third party tool to visualize graph|
+|InfiniteGraph| We can use Infinitegraph Visualizer[13]  |
+|TigerGraph|Visual query Builder and explore graph page |
 
 
 
 
 ## Usecase
+Generally, graph databases can be used in the area of Social network analyis, recommendation, and fraud detection. Besides the common uses case, each graph database can have specific use cases as well that have been listed below.
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|TigerGraph|
 |------|----|-----|-----|------|-----|-----|-----|
-|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Recommendation,  Social network analysis|Ge-temporal reasoning, Social network analysis|Fraud Detection, Network/IT operations, Graph search, Recommendation engines, Forensic Analysis,  Recommendation Engines, Fraud Detection, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics|  fraud detection, customer 360, AI, and machine learning, Real-Time Monitoring and Control of Dynamic Networks, Internet of Things|
+|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Social network analysis|Geospatial, temporal reasoning, |Network/IT operations, Graph search Forensic Analysis| Network security, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics| Customer 360, AI, and machine learning, Real-Time Monitoring and Control of Dynamic Networks, Internet of Things|
 
 
 
@@ -166,10 +167,12 @@ Most graph databases lack GUI  to quickly add new nodes, set labels, set propert
 2. “Neo4j,” http://neo4j.org/.
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
-5. "OrientDB"
+5. "OrientDB" https://orientdb.com/docs/last/index.html
 6."Amazon Neptune" https://aws.amazon.com/neptune/
 7. “Infinitegraph,” http://infinitegraph.com/.
 8. Yu Xu, Victor Lee, Mingxi Wu, Gaurav Deshpande, Alin Deutsch. Native Parallel Graphs: The Next Generation of Graph Database for Real-Time Deep Link Analytics, 2018. https://www.tigergraph.com/wp-content/uploads/2018/09/Native-Parallel-Graphs-The-Next-Generation-of-Graph-Database-for-Real-Time-Deep-Link-Analytics.pdf
 9. Renzo  Angles.   A  comparison  of  current  graph  database  models. _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
 10. Diogo Fernandes and Jorge Bernardino. Graph databases comparison: Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
 11. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
+12. "OrientDB" https://orientdb.com/docs/3.0.x/studio/working-with-data/graph-editor/
+13.Infinite Graph. Meaningfull Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/
