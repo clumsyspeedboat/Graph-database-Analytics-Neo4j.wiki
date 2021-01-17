@@ -54,7 +54,7 @@ Unlike traditional databases, graph database does not have a standard querying l
 |----------------|-------------------|-----|----|
 |ArangoDB|AQL|JAVA|-|
 |Neo4j|Cypher|JAVA|-|
-|AllegroGraph |SPARQL|JAVA, Python|✓|
+|AllegroGraph |SPARQL|JAVA, Python,Perl, C#|✓|
 |OrientDB|SQL or GREMLIN|JAVA|-|
 |Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
 |HyperGraphDB|SQL styled|JAVA|-|
@@ -108,9 +108,9 @@ Some Graph database also stores data as Hypergraphs where the links are often co
 
 Sharding is the ability of the database to break the large dataset into smaller parts called shards which are easily manageable and faster. 
 
-| Graph Database | Sharding| ACID compliant|
+| Graph Database | Sharding| ACID compliant
 |----------------|------------|----|
-|ArangoGraph|Yes|Yes|
+|ArangoDB|Yes|Yes|
 |Neo4j|No|Yes|
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
@@ -119,10 +119,21 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |InfiniteGraph|No |Yes|
 |TigerGraph|Yes |Yes|
 
-Graph Visualization. A final factor here is one that is unique to graph databases: the ability to display
-a graph, either as an included capability or supported by a third party tool. A good visual display
-greatly aids in the interpretation of the data. How large a graph can be displayed, and how is the layout
-determined? Does the visualization system also support graph exploration or querying?
+## Based on support for Graph Visualization. 
+ 
+To interpreter the data, good visualization is a critical component a graph database should include. The ease of visualizing the graph should also be considered.
+| Graph Database | Graph Visualization| 
+|----------------|------------|
+|ArangoDB|Graph Viewer included|
+|Neo4j|Neo4j Bloom included|
+|AllegroGraph |Uses Gruff's visualization capability via web browser|
+|OrientDB|Offers a graph editor to visualize and edit the graphs |
+|Amazon Neptune|Allows visualization of graph using the Neptune Workbemch|
+|HyperGraphDB|No|
+|InfiniteGraph|No |
+|TigerGraph|Yes |
+
+
 
 
 ## Usecase
