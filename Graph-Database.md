@@ -16,7 +16,7 @@ Just like its name suggests, the Graph database stores the data as well as its r
 
 
 ## Top Graph databases according to the internet search
-ArangoDB, Neo4J,OrientDB,AllegroGraph,Amazon Neptune,DataStax,HyperGraphDB,InfiniteGraph,sones,Filament, Titan, GraphDB
+ArangoDB, Neo4J,OrientDB,AllegroGraph,Amazon Neptune, DataStax, HyperGraphDB,InfiniteGraph,sones,Filament, Titan, GraphDB
 
 
 In the upcoming section, we will be listing out the most frequently used and unique graph databases and compare them as well.
@@ -75,7 +75,7 @@ To compare the databases from the perspective of data storing, we have considere
 |AllegroGraph |✓|✓|✓|✓|
 |OrientDB|✓|✓|✓|✓|
 |Amazon Neptune|✓|✓|✓|✓|
-|HyperGraphDB|✓|✓||✓|
+|HyperGraphDB|✓|✓|-|✓|
 |InfiniteGraph|-|✓|✓|✓|
 |TigerGraph|✓|✓|✓|✓|
 
@@ -99,7 +99,7 @@ Some Graph database also stores data as Hypergraphs where the links are often co
 |OrientDB|Supports data models in graph, objects, documents as well as key/value|Property Graph|
 |Amazon Neptune| Supports graph models and RDF|Property graph|
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
-|InfiniteGraph||Property graph|
+|InfiniteGraph|Labeled directed multigraph|Property graph|
 |TigerGraph|uses a Graph data model and Native graph storage|Property graph|
 
 
