@@ -157,7 +157,7 @@ Generally, graph databases can be used in the area of Social network analyis, re
 2. Since most real-world graphs are very dynamic and generate large volumes of data at a rapid rate, it is challenging to store the historical trace compactly and efficiently execute the queries at the same time.
 3. The low latency query execution is more prioritized in current graph databases over high-throughput data analytics.
 4. Parallelisation is crucial in the context of big graphs so that the data can be handled efficiently by one server however only few graph databases have proper implementation of parallelization.
-5. Graph databases are inefficient if the graph datasets to the query are heterogeneity, incompleteness, and inconsistency.
+5. Graph databases are inefficient if the graph datasets to the query are heterogeneous, incompleteness, and inconsistency.
 Most graph databases lack GUI  to quickly add new nodes, set labels, set properties and relationships with a click.
 [14]
 
