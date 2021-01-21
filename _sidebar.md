@@ -19,3 +19,5 @@
   2. [APOC](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Import-Data-using-APOC_Neo4j)
 
 ## Optimization techniques for GDB
+* [Data Distribution](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#1-data-distribution)
+* [Query decomposition and incremental processing](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#2-query-decomposition-and-incremental-processing)
