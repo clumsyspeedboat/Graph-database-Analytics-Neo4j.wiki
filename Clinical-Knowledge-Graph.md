@@ -26,7 +26,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Step 3:** Add the full path to the python into Path under Environment variables
 
-**Step 4:** While installing Microsoft Visual C++ Build tools, we can manage the workload and install only **C++ build tool **under **Workload**
+**Step 4:** While installing Microsoft Visual C++ Build tools, we can manage the workload and install only **C++ build tool ** under **Workload**
 
 **Step 4.1:** Also install the latest version of **MSVC v142 - VS 2019 C++ x64/x86** build tools and **Windows 10 SDK** from **Individual Components**
 
@@ -37,7 +37,8 @@ Solution: download the exact version suggested in the document "Getting started 
 
 **2. Access denied** <br/>
 Solution 1: Run Command Prompt as administrator <br/>
-Solution 2: > * Open a Python shell
+Solution 2: 
+> * Open a Python shell
 > * Go to task manager
 > * Find the python process
 > * Right-click and open the location
@@ -51,10 +52,10 @@ Solution 2: > * Open a Python shell
 **Step 5.1:** Add the same path executable path in the Variable path under **System Variable** as well
 
 **Step 5.2:** 
->install.packages('BiocManager')
->BiocManager::install()
->BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))
->install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')
+>install.packages('BiocManager')  <br/>
+>BiocManager::install()<br/>
+>BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute')) <br/>
+>install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/') <br/>
 
 **Problem encountered during step 5** :
 1. R isn't recognized by the command prompt
@@ -63,75 +64,53 @@ Solution: add path to executable R in **Path** under **user variable** as well
 **Step 6:** Create a Virtual environment with the command python 
 >-m venv path\to\env_name
 
-**Step 6.1: **Activate the virtual environment
+**Step 6.1:** Activate the virtual environment
 > path\to\env_name\Scripts\activate.bat
 
 
 `Note: Virtual environment should be activated and neo4j must be running while building CKG graph`
 
 
-**Step 7:** Set up the Ckg by cloning the master branch of CKG GitHub repo into your device
+**Step 7:** Set up the Ckg by cloning the master branch of CKG GitHub repository into your device
 
-**Step 7.1:** Go to the cloned CKG and install all the required packages by running the following commands
-`> **_cd CKG\_**`
-`> **_pip3 install --upgrade pip_**`
-`> _**pip3 install --ignore-installed -r requirements.tx**_t`
-
-_**Step 7.2:**_ Create an appropriate directory architecture within the local copy of the cloned repository using the following commands
-`_**> python setup_CKG.py**_`
-`_**> python setup_config_files.py**_`
-
-step 7.2 : This will automatically create the data folder and all subfolders, as well as setup the configuration for the log files where all errors and warnings related to the code will be written to.
-
-In Windows, the database url needs to be set to localhost instead of 0.0.0.0 (non-particular address). To change this configuration open the file C:\CKG\src\graphdb_connector\connector_config.yml and modify the line: db_url: “0.0.0.0” to db_url: “localhost”.
+**Step 7.1:** Go to the cloned CKG and install all the required packages by running the following commands<br/>
+> cd CKG\ <br/>
+> pip3 install --upgrade pip <br/>
+> pip3 install --ignore-installed -r requirements.txt <br/>
 
 
-**Problem Encountered:**
-1) `_**pip3 install --ignore-installed -r requirements.txt**_` showed an error for downloading panda
+**Step 7.2:** Create an appropriate directory architecture within the local copy of the cloned repository using the following commands <br/>
+> python setup_CKG.py <br/>
+> python setup_config_files.py <br/>
+
+
+**Step 7.2:** Open the file `C:\CKG\src\graphdb_connector\connector_config.yml` and modify the `line: db_url: “0.0.0.0”` to `db_url: “localhost”..
+
+
+**Problem Encountered during step 6 to 7**
+1) `pip3 install --ignore-installed -r requirements.txt**` showed an error for downloading panda
 
 Solution: Manually install the packages
-* Go to https://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
-* Download the pandas from there and keep it in the file where your ckg is downloaded
-* pip install pandas-1.2.0-cp38-cp38-win_amd64.whl --force-reinstall
+> * Go to https://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
+> * Download the pandas and add them to the file where your CKG repo has been cloned
+> * `pip install pandas-1.2.0-cp38-cp38-win_amd64.whl --force-reinstall` to install pandas
 
-Step 8: Add CKG to the environment variables
-In the Environment variables dialog, click New in the top half of the dialog, to make a new user variable
+Step 8: Add CKG to the environment variables by making a new user variable named `PYTHONPATH` and add the value as the path to the CKG code directory
 
-Give the variable name as PYTHONPATH and the value is the path to the CKG code directory, for example C:\CKG\src. Notice that the path should always finish with \CKG\src.
-To confirm that the environment variable is correctly set in command line type:
+Step 8.1: To confirm that the environment variable is correctly set in command line type:
 > echo %PYTHONPATH%
 This will print the path you used as a value (e.g. C:\CKG\src).
 
 
 Step 9: To build a graph database 
-$ cd src/graphdb_builder/builder
-$ python builder.py -b full -u neo4j
+> `cd src/graphdb_builder/builder`
+> `python builder.py -b full -u neo4j`
 
+**Problem encountered:ImportError: cannot import name 'clock' from 'time' (unknown location)**
+Solution 1: Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` replace `time.clock` to `time.perf_counter `
 
+Solution 2: Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` instead of importing `clock`, you should import `time`. It should be like "`from time import time`". Then instead of using` clock()`, you should use `time()`
 
-
-Before running builder.py, please make sure your Neo4j graph is running. The builder will fail otherwise.
-
-
-While running python builder.py -b full -u neo4j
-Problem encountered:
-(CKG_ENV) C:\Users\sitas\CKG\src\graphdb_builder\builder>python builder.py -b full -u neo4j
-Traceback (most recent call last):
-  File "builder.py", line 14, in <module>
-    from graphdb_builder.builder import importer, loader
-  File "C:\Users\sitas\CKG\src\graphdb_builder\builder\importer.py", line 20, in <module>
-    from graphdb_builder.users import users_controller as uh
-  File "C:\Users\sitas\CKG\src\graphdb_builder\users\users_controller.py", line 8, in <module>
-    from passlib.hash import bcrypt
-  File "C:\Users\sitas\CKG_ENV\lib\site-packages\passlib\hash.py", line 25, in <module>
-    from passlib.registry import _proxy
-  File "C:\Users\sitas\CKG_ENV\lib\site-packages\passlib\registry.py", line 12, in <module>
-    from passlib.ifc import PasswordHash
-  File "C:\Users\sitas\CKG_ENV\lib\site-packages\passlib\ifc.py", line 10, in <module>
-    from passlib.utils.decor import deprecated_method
-  File "C:\Users\sitas\CKG_ENV\lib\site-packages\passlib\utils\__init__.py", line 845, in <module>
-    from time import clock as timer
-ImportError: cannot import name 'clock' from 'time' (unknown location)
 
 
 Tried solution
