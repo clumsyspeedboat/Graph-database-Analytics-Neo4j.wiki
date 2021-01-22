@@ -17,7 +17,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 Step 1: First steps were to download all the requirements with specified versions (note if not downloaded the version specified we will face errors)
 
-Step 2: Open the Neo4j Desktop and create a database by clicking <span style= "color:red;">ADD Database </span>then create a local Graph using Password "NeO4J"
+Step 2: Open the Neo4j Desktop and create a database by clicking <span style= "color:red">ADD Database </span>then create a local Graph using Password "NeO4J"
 Step 2.1: Install APOC and Graph data Science Library by clicking on Manage then Plugins
 Step 2.2: we have to go to the settings tab and comment the option of dbms.directories.import=import by adding # at the beginning of the line.
 
