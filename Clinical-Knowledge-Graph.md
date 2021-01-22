@@ -2,7 +2,7 @@
 
 Clinical Knowledge Graph (CKG) is an ambitious project that incorporates analysis, mining, and integration of Knowledge from clinical data from various popular biomedical databases. In this project, we will specifically deal with meta-protein data and aim to not only show the potential of Neo4j for the analysis of Clinical Knowledge graph data but optimize the performance of graph databases as well.
 
-This specific blog concerns the problems we faced as a team while integrating the CKG into Neo4j and the solution we came up with not the steps to build CKG. For Step by Step procedure please follow the article [Getting started with windows- Clinical Knowledge Graph](https://ckg.readthedocs.io/en/latest/intro/getting-started-with-windows.html)
+This specific blog concerns the problems we faced as a team while integrating the CKG into Neo4j and the solution we came up with not the steps to build CKG. For Step by Step procedure please follow the article [Getting started with windows-Clinical Knowledge Graph](https://ckg.readthedocs.io/en/latest/intro/getting-started-with-windows.html)
 
 ## Task: Integrating CKG into Neo4j
 
@@ -15,16 +15,16 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 ### Steps
 
-Step 1: First steps were to download all the requirement with specified versions (note if not downloaded the version specified we will face errors)
+Step 1: First steps were to download all the requirements with specified versions (note if not downloaded the version specified we will face errors)
 
-Step 2: Open the Neo4j Desktop All and create a database by clicking ADD database then create a local Graph using Password "NeO4J"
+Step 2: Open the Neo4j Desktop and create a database by clicking <span style= "color:red;">ADD Database </span>then create a local Graph using Password "NeO4J"
 Step 2.1: Install APOC and Graph data Science Library by clicking on Manage then Plugins
 Step 2.2: we have to go to the settings tab and comment the option of dbms.directories.import=import by adding # at the beginning of the line.
 
 Step 3: Add the full path to the python into Path under Environment variables
 
 Step 4: While installing Mircrosoft Visual C++ Build tools, we can manage the workload and install only C++ build tool.
-Step 4.1: Also install the lastest version of MSVC v142 - VS 2019 C++ x64/x86 build tools and Windows 10 SDK from Individual Components
+Step 4.1: Also install the latest version of MSVC v142 - VS 2019 C++ x64/x86 build tools and Windows 10 SDK from Individual Components
 
 **Problem encountered during these step 1 to 4**
 1. Version mismatched 
