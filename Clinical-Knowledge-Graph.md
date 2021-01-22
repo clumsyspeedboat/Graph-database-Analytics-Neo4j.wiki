@@ -15,7 +15,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 ### Steps
 
-**Step 1: **First steps were to download all the requirements with specified versions (note if not downloaded the version specified we will face errors)
+**Step 1:** First steps were to download all the requirements with specified versions (note if not downloaded the version specified we will face errors)
 
 **Step 2:** Open the Neo4j Desktop and create a database by clicking _**ADD Database**_ then create a local Graph using Password **_"NeO4J"_**
 
@@ -29,13 +29,13 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Step 4.1:** Also install the latest version of **_MSVC v142 - VS 2019 C++ x64/x86_** build tools and **_Windows 10 SDK_** from **_Individual Components_**
 
-**Problem encountered during these step 1 to 4**
+**Problem encountered during these step 1 to 4** <br/>
 
-**1. Version mismatched **
+**1. Version mismatched** <br/>
 Solution: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
 
-**2. Access denied **
-Solution 1: Run Command Prompt as administrator`/br`
+**2. Access denied** <br/>
+Solution 1: Run Command Prompt as administrator <br/>
 Solution 2: 
 * Open a Python shell
 * Go to task manager
@@ -51,10 +51,10 @@ Solution 2:
 **Step 5.1:** Add the same path executable path in the Variable path under _**System Variable**_ as well
 
 **Step 5.2:** 
-install.packages('BiocManager')</br>
-BiocManager::install()</br>
-BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))</br>
-install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')</br>
+`install.packages('BiocManager')<br/>`
+`BiocManager::install()<br/>`
+`BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))<br/>`
+`install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')<br/>`
 
 **Problem encountered** :
 1. R wasn't recognized by the command prompt
