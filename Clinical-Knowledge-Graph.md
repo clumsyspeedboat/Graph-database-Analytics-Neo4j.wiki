@@ -14,6 +14,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 4. R
 
 ### Setting up Java
+
 **Step 1:** Java is usually preinstalled in windows 10 therefore we should download [JRE kit](https://www.oracle.com/java/technologies/javase-jre8-downloads.html)
 
 ### Setting up Neo4j, python and Microsoft Visual
@@ -36,11 +37,14 @@ This specific blog concerns the problems we faced as a team while integrating th
 ### **Problem encountered during Downloading and setting up Neo4j, python and Microsoft Visual** <br/>
 
 **1. Version mismatched** <br/>
-Solution: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
+
+**Solution**: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
 
 **2. Access denied** <br/>
-Solution 1: Run Command Prompt as administrator <br/>
-Solution 2: 
+
+**Solution 1**: Run Command Prompt as administrator <br/>
+
+**Solution 2: **
 > * Open a Python shell
 > * Go to task manager
 > * Find the python process
@@ -65,7 +69,9 @@ Solution 2:
 >install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/') <br/>
 
 ### **Problem encountered during step 5** :
+
 **1. R isn't recognized by the command prompt**  <br/>
+
 **Solution:** add path to executable R in **Path** under **user variable** as well
 
 ### Create a virtual environemt
@@ -100,6 +106,7 @@ Solution 2:
 ### **Problem Encountered while setting up CKG**
 
 **1) Error for downloading panda** <br/>
+
 **Solution:** Manually install the packages <br/>
 > * Go to https://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
 > * Download the pandas and add them to the file where your CKG repo has been cloned
@@ -122,7 +129,9 @@ This will print the path you used as a value (e.g. C:\CKG\src).
 > `python builder.py -b full -u neo4j`
 
 ### Problem encountered while building Neo4j Graph Database 
+
 **1) ImportError: cannot import name 'clock' from 'time' (unknown location)**
+
 **Solution 1:** Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` replace `time.clock` to `time.perf_counter `
 
 **Solution 2:** Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` instead of importing `clock`, you should import `time`. It should be like "`from time import time`". Then instead of using` clock()`, you should use `time()`  <br/>
