@@ -13,11 +13,11 @@ This specific blog concerns the problems we faced as a team while integrating th
 3. Python (Though in document version 3.6 was suggested, python of version 3.8 is more appropriate)
 4. R
 
-### Setting up Java
+### 1. Setting up Java
 
 **Step 1:** Java is usually preinstalled in windows 10 therefore we should download [JRE kit](https://www.oracle.com/java/technologies/javase-jre8-downloads.html)
 
-### Setting up Neo4j, python and Microsoft Visual
+### 2. Setting up Neo4j, python and Microsoft Visual
 
 **Step 1:** Download [Python](https://cran.r-project.org/bin/windows/base/) and [Ne04j](https://neo4j.com/download-neo4j-now/?utm_program=emea-prospecting&utm_source=google&utm_medium=cpc&utm_campaign=emea-search-branded&utm_adgroup=neo4j-desktop&gclid=Cj0KCQiAjKqABhDLARIsABbJrGkCdcGJQ2CpOdsHNMJ_jfu3Z5x9lVeZOaV-QNTENwqCh9iYoNpwdQQaAhSTEALw_wcB)
 `(Note: if not downloaded the version specified we will face errors)`
@@ -54,7 +54,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 > * Click the Security tab and hit 'edit'
 > * Add everyone and give them permission to Read and Write.
 
-### Setting up R
+### 3. Setting up R
 
 **Step 1:** Download [R](https://cran.r-project.org/bin/windows/base/)
 
@@ -74,7 +74,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Solution:** add path to executable R in **Path** under **user variable** as well
 
-### Create a virtual environemt
+### 4. Create a virtual environemt
 
 **Step 1:** Create a Virtual environment with the command python 
 >-m venv path\to\env_name
@@ -85,7 +85,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 `Note: Virtual environment should be activated and neo4j must be running while building CKG graph`
 
-### Setting up CKG
+### 5. Setting up CKG
 
 **Step 1:** Set up the Ckg by cloning the master branch of CKG GitHub repository into your device
 
@@ -113,7 +113,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 > * `pip install pandas-1.2.0-cp38-cp38-win_amd64.whl --force-reinstall` to install pandas
 
 
-### Add CKG to environment variables
+### 6. Add CKG to environment variables
 
 **Step 1:** Add CKG to the environment variables by making a new user variable named `PYTHONPATH` and add the value as the path to the CKG code directory
 
@@ -121,7 +121,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 > echo %PYTHONPATH%  <br/>
 This will print the path you used as a value (e.g. C:\CKG\src).
 
-### Build Neo4j Graph Database
+### 7. Build Neo4j Graph Database
 
 
 **Step 1:** To build a graph database  <br/>
