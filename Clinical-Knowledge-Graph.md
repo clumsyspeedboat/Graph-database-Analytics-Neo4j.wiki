@@ -27,15 +27,16 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Step 4:** While installing Microsoft Visual C++ Build tools, we can manage the workload and install only **_C++ build tool_** under **_Workload_**
 
-**Step 4.1:** Also install the latest version of **_MSVC v142 - VS 2019 C++ x64/x86_** build tools and **_Windows 10 SDK _from _Individual Components_**
+**Step 4.1:** Also install the latest version of **_MSVC v142 - VS 2019 C++ x64/x86_** build tools and **_Windows 10 SDK_** from **_Individual Components_**
 
-### ****Problem encountered during these step 1 to 4****
+**Problem encountered during these step 1 to 4**
 
 **1. Version mismatched **
 Solution: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
 
-**2. Acces denied **
-Solution: 
+**2. Access denied **
+Solution 1: Run Command Prompt as administrator`/br`
+Solution 2: 
 * Open a Python shell
 * Go to task manager
 * Find the python process
@@ -45,28 +46,31 @@ Solution:
 * Click the Security tab and hit 'edit'
 * Add everyone and give them permission to Read and Write.
 
-
-
 **Step 5:** In the Environment variable, click **_New_ **buttons in **_User Variable_** and make a new variable with the name R, and include a path to executable R as the Value.
 
 **Step 5.1:** Add the same path executable path in the Variable path under _**System Variable**_ as well
 
-Step 5.2: install.packages('BiocManager')
-BiocManager::install()
-BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))
-install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')
+**Step 5.2:** 
+install.packages('BiocManager')</br>
+BiocManager::install()</br>
+BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))</br>
+install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')</br>
 
 **Problem encountered** :
 1. R wasn't recognized by the command prompt
-Solution: add path to executable R in Path under user variable as well
+Solution: add path to executable R in _**Path**_ under _**user variable**_ as well
 
-Step 6: Create a Virtual environment with command python -m venv path\to\env_name
-Step 6.1: Activate the virtual environment with command  path\to\env_name\Scripts\activate.bat
+**Step 6:** Create a Virtual environment with the command python _**-m venv path\to\env_name**_
+
+**Step 6.1: **Activate the virtual environment with command _** path\to\env_name\Scripts\activate.bat**_
 
 
-Step 7: Setting up the Ckg by cloning the master branch of CKG github repo into your PC
-Step 7.1: All the packages can be found in requirement.txt
-Step 7.1: Go to the cloned CKG and install all the required packages by running the following commands
+**Step 7:** Set up the Ckg by cloning the master branch of CKG GitHub repo into your device
+
+**Step 7.1:** All the packages can be found in requirement.txt
+
+**Step 7.1:** Go to the cloned CKG and install all the required packages by running the following commands
+
 Step 7.2
 
 > cd CKG\
