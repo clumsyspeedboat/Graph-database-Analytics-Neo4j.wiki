@@ -51,8 +51,8 @@ Solution 2:
 **Step 5.1:** Add the same path executable path in the Variable path under _**System Variable**_ as well
 
 **Step 5.2:** 
-`install.packages('BiocManager')<br/>`
-`BiocManager::install()<br/>`
+`install.packages('BiocManager')` <br/>
+`BiocManager::install()`<br/>
 `BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))<br/>`
 `install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/')<br/>`
 
