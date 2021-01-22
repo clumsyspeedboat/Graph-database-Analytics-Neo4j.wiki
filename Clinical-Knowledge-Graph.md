@@ -17,18 +17,21 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 Step 1: First steps were to download all the requirements with specified versions (note if not downloaded the version specified we will face errors)
 
-Step 2: Open the Neo4j Desktop and create a database by clicking <span style= "color:red">ADD Database </span>then create a local Graph using Password "NeO4J"
-Step 2.1: Install APOC and Graph data Science Library by clicking on Manage then Plugins
-Step 2.2: we have to go to the settings tab and comment the option of dbms.directories.import=import by adding # at the beginning of the line.
+Step 2: Open the Neo4j Desktop and create a database by clicking _**ADD Database**_ then create a local Graph using Password **_"NeO4J"_**
+
+Step 2.1: Install APOC and Graph data Science Library by clicking on _**Manage**_ then **_Plugins_**
+
+Step 2.2: we have to go to the settings tab and comment on the option of **_dbms.directories.import=import_ **by adding # at the beginning of the line.
 
 Step 3: Add the full path to the python into Path under Environment variables
 
-Step 4: While installing Mircrosoft Visual C++ Build tools, we can manage the workload and install only C++ build tool.
-Step 4.1: Also install the latest version of MSVC v142 - VS 2019 C++ x64/x86 build tools and Windows 10 SDK from Individual Components
+Step 4: While installing Microsoft Visual C++ Build tools, we can manage the workload and install only _C++ build tool_ under _Workload_
+
+Step 4.1: Also install the latest version of **_MSVC v142 - VS 2019 C++ x64/x86_** build tools and **_Windows 10 SDK _from _Individual Components_**
 
 **Problem encountered during these step 1 to 4**
 1. Version mismatched 
-Solution: downloaded the exact version suggested in the document "Getting started with CKG for windows 10". If still the problem arises download python 3.8
+Solution: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
 
 2. Acces denied 
 Solution: 
@@ -43,8 +46,10 @@ Solution:
 
 
 
-Step 5: In the Environment variable, click New buttons in User Variable and make a new variable with the name R, and include a path to executable R as the Value.
-Step 5.1: Add the same path executable path in the Variable path under System Variable as well
+Step 5: In the Environment variable, click **_New_ **buttons in **_User Variable_** and make a new variable with the name R, and include a path to executable R as the Value.
+
+Step 5.1: Add the same path executable path in the Variable path under _**System Variable**_ as well
+
 Step 5.2: install.packages('BiocManager')
 BiocManager::install()
 BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute'))
