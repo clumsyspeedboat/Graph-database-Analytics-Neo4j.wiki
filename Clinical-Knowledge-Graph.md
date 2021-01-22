@@ -14,7 +14,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 4. R
 
 ### Setting up Java
-**Step 1:**Java is usually preinstalled in windows 10 therefore we should download [JRE] kit (https://www.oracle.com/java/technologies/javase-jre8-downloads.html)
+**Step 1:** Java is usually preinstalled in windows 10 therefore we should download [JRE kit](https://www.oracle.com/java/technologies/javase-jre8-downloads.html)
 
 ### Setting up Neo4j, python and Microsoft Visual
 
