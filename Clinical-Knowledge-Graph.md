@@ -30,7 +30,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Step 4.1:** Also install the latest version of **MSVC v142 - VS 2019 C++ x64/x86** build tools and **Windows 10 SDK** from **Individual Components**
 
-**Problem encountered during these step 1 to 4** <br/>
+#### **Problem encountered during these step 1 to 4** <br/>
 
 **1. Version mismatched** <br/>
 Solution: download the exact version suggested in the document "Getting started with CKG for windows 10". If still, the problem arises download python 3.8
@@ -57,9 +57,9 @@ Solution 2:
 >BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute')) <br/>
 >install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/') <br/>
 
-**Problem encountered during step 5** :
-1. R isn't recognized by the command prompt
-Solution: add path to executable R in **Path** under **user variable** as well
+#### **Problem encountered during step 5** :
+**1. R isn't recognized by the command prompt**  <br/>
+**Solution:** add path to executable R in **Path** under **user variable** as well
 
 **Step 6:** Create a Virtual environment with the command python 
 >-m venv path\to\env_name
@@ -87,41 +87,31 @@ Solution: add path to executable R in **Path** under **user variable** as well
 **Step 7.2:** Open the file `C:\CKG\src\graphdb_connector\connector_config.yml` and modify the `line: db_url: “0.0.0.0”` to `db_url: “localhost”..
 
 
-**Problem Encountered during step 6 to 7**
-1) `pip3 install --ignore-installed -r requirements.txt**` showed an error for downloading panda
-
-Solution: Manually install the packages
+#### **Problem Encountered during step 6 to 7**
+**1) Error for downloading panda** <br/>
+**Solution:** Manually install the packages <br/>
 > * Go to https://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas
 > * Download the pandas and add them to the file where your CKG repo has been cloned
 > * `pip install pandas-1.2.0-cp38-cp38-win_amd64.whl --force-reinstall` to install pandas
 
-Step 8: Add CKG to the environment variables by making a new user variable named `PYTHONPATH` and add the value as the path to the CKG code directory
+**Step 8:** Add CKG to the environment variables by making a new user variable named `PYTHONPATH` and add the value as the path to the CKG code directory
 
-Step 8.1: To confirm that the environment variable is correctly set in command line type:
-> echo %PYTHONPATH%
+**Step 8.1:** To confirm that the environment variable is correctly set in command line type: <br/>
+> echo %PYTHONPATH%  <br/>
 This will print the path you used as a value (e.g. C:\CKG\src).
 
 
-Step 9: To build a graph database 
+**Step 9:** To build a graph database  <br/>
 > `cd src/graphdb_builder/builder`
 > `python builder.py -b full -u neo4j`
 
-**Problem encountered:ImportError: cannot import name 'clock' from 'time' (unknown location)**
-Solution 1: Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` replace `time.clock` to `time.perf_counter `
+#### ****Problem encountered:ImportError: cannot import name 'clock' from 'time' (unknown location)****
+**Solution 1:** Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` replace `time.clock` to `time.perf_counter `
 
-Solution 2: Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` instead of importing `clock`, you should import `time`. It should be like "`from time import time`". Then instead of using` clock()`, you should use `time()`
+**Solution 2:** Go to the file `cd CKG_ENV\lib\site-packages\passlib\utils\__init__.py` instead of importing `clock`, you should import `time`. It should be like "`from time import time`". Then instead of using` clock()`, you should use `time()`  <br/>
 
+Run `python builder.py -b full -u neo4j`
 
-
-Tried solution
-
-Tried replacing time.clock to time.perf_counter (didnt work)
-According to the source download The solution was to install Python 3.6, after that it runs perfectly.
-
-However, I had to 3.6 which didnt work so i had to switch to python.3.8
-What to do now?
-
-2)instead of importing clock, you should import time. It should be like "from time import time". Then instead of using clock(), you should use time()
 
 
 
