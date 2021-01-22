@@ -1,17 +1,19 @@
 # Clinical Knowledge Graph 
 
-Clinical Knowledge Graph is an ambitious project that incorporates analysis, mining, and integration of Knowledge from clinical data from various popular biomedical databases. In this project, we will specifically deal with meta-protein data and aim to not only show the potential of Neo4j for the analysis of Clinical Knowledge graph data but optimize the performance of graph databases as well.
+Clinical Knowledge Graph Ä(CKG) is an ambitious project that incorporates analysis, mining, and integration of Knowledge from clinical data from various popular biomedical databases. In this project, we will specifically deal with meta-protein data and aim to not only show the potential of Neo4j for the analysis of Clinical Knowledge graph data but optimize the performance of graph databases as well.
 )
-This specific blog concerns the problems we faced as a team while integrating the CKG into Neo4j and the solution we came up with not the steps to build CkG. For Step by Step procedure please follow the article ["Getting started with windows- Clinical Knowledge Graph" ](https://ckg.readthedocs.io/en/latest/intro/getting-started-with-windows.html
+This specific blog concerns the problems we faced as a team while integrating the CKG into Neo4j and the solution we came up with not the steps to build CKG. For Step by Step procedure please follow the article [Getting started with windows- Clinical Knowledge Graph(https://ckg.readthedocs.io/en/latest/intro/getting-started-with-windows.html
+
 ## Task: Integrating CKG into Neo4j
 
 ### Requirements
+
 1. Neo4j
 2. Java and JRE (Java is usually preinstalled in windows 10 therefore  we can download JRE)
 3. Python (Though in document version 3.6 was suggested, python of version 3.8 is more appropriate)
 4. R
 
-## Steps
+### Steps
 
 Step 1: First steps were to download all the requirement with specified versions (note if not downloaded the version specified we will face errors)
 
