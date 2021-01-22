@@ -12,12 +12,13 @@ This specific blog concerns the problems we faced as a team while integrating th
 2. Java
 3. Python (Though in document version 3.6 was suggested, python of version 3.8 is more appropriate)
 4. R
+5. Microsoft visual studios
 
 ### 1. Setting up Java
 
 **Step 1:** Java is usually preinstalled in windows 10 therefore we should download [JRE kit](https://www.oracle.com/java/technologies/javase-jre8-downloads.html)
 
-### 2. Setting up Neo4j, python and Microsoft Visual
+### 2. Setting up Neo4j, python, and Microsoft Visual
 
 **Step 1:** Download [Python](https://cran.r-project.org/bin/windows/base/) and [Ne04j](https://neo4j.com/download-neo4j-now/?utm_program=emea-prospecting&utm_source=google&utm_medium=cpc&utm_campaign=emea-search-branded&utm_adgroup=neo4j-desktop&gclid=Cj0KCQiAjKqABhDLARIsABbJrGkCdcGJQ2CpOdsHNMJ_jfu3Z5x9lVeZOaV-QNTENwqCh9iYoNpwdQQaAhSTEALw_wcB)
 `(Note: if not downloaded the version specified we will face errors)`
