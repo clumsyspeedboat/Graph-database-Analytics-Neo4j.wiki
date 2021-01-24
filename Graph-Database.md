@@ -159,7 +159,7 @@ Neo4j which is the general-purpose Operational Graph database triumphs rest of t
 2. “Neo4j,” http://neo4j.org/.
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
-5. "OrientDB" https://orientdb.com/docs/last/index.html
+5. "OrientDB" https://orientdb.com/docs/last/index.html <br/>
 6."Amazon Neptune" https://aws.amazon.com/neptune/
 7. “Infinitegraph,” http://infinitegraph.com/.
 8. Yu Xu, Victor Lee, Mingxi Wu, Gaurav Deshpande, Alin Deutsch. Native Parallel Graphs: The Next Generation of Graph Database for Real-Time Deep Link Analytics, 2018. https://www.tigergraph.com/wp-content/uploads/2018/09/Native-Parallel-Graphs-The-Next-Generation-of-Graph-Database-for-Real-Time-Deep-Link-Analytics.pdf
