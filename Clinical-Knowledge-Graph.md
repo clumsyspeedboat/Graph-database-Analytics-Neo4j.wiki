@@ -9,7 +9,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 ### Requirements
 |Software| Hardware |
 |--------|---------|
-|Neo4j<br/> Java<br/>Python<br/> R<br/> Microsoft visual studios| ----|
+|Neo4j<br/> Java<br/>Python<br/> R<br/> Microsoft visual studios|CoreI7 or Equivalent<br/> 128gb of storage (SSD)<br/> 16gb mermory|
 
 ### 1. Setting up Java
 
