@@ -40,9 +40,9 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **2. Access denied** <br/>
 
-**Solution 1**: Run Command Prompt as administrator <br/>
+**Solution 1:** Run Command Prompt as administrator <br/>
 
-**Solution 2: **
+**Solution 2:**
 > * Open a Python shell
 > * Go to task manager
 > * Find the python process
