@@ -22,4 +22,4 @@
 * [Query decomposition and incremental processing](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#2-query-decomposition-and-incremental-processing)
 
 ## Clinical Knowledge Graph 
-* Building Clinical Knowledge Graph with Neo4j
+* [Building Clinical Knowledge Graph with Neo4j](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Clinical-Knowledge-Graph)
