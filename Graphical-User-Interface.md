@@ -37,6 +37,6 @@ We provide a thorough overview of the Graphical User Interface in the following 
   5. Graphistry by Graphistry
   6. Graphlytic by Graphlytic
 
-_source: "Graph Visualizytion Tools", neo4j, https://neo4j.com/developer/tools-graph-visualization/_ 
+_source: "Graph Visualization Tools", neo4j, https://neo4j.com/developer/tools-graph-visualization/_ 
 
 The abundance of tools & libraries available in Neo4j, both built-in & external based on JavaScript, gives it quite the upperhand in terms of flexibility, ease-of-visualization and adaptability.
