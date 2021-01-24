@@ -9,11 +9,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 ### Requirements
 |Software| Hardware |
 |--------|---------|
-|1. Neo4j
-2. Java
-3. Python (Though in document version 3.6 was suggested, python of version 3.8 is more appropriate)
-4. R
-5. Microsoft visual studios| ----|
+|Neo4j<br/> Java<br/>Python<br/> R<br/> Microsoft visual studios| ----|
 
 ### 1. Setting up Java
 
