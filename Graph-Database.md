@@ -61,7 +61,7 @@ Unlike traditional databases, graph database does not have a standard querying l
 |InfiniteGraph|GREMLIN|JAVA(core C++|
 |TigerGraph|GSQL|RESTful HTTP/JSON API|
 
-[1][2][3][4][5][6][7][8]
+
 
 
 ### Based on data storing and support for data storing
@@ -70,15 +70,16 @@ To compare the databases from the perspective of data storing, we have considere
 
 | Graph Database | Main Memory| External Memory |Backup |Indexes|
 |----------------|------------|-------------|-------------|--------|
-|ArangoDB|✓|✓|✓|✓|[15]
+|ArangoDB|✓|✓|✓|✓|
 |Neo4j|✓|✓|✓|✓|
 |AllegroGraph |✓|✓|✓|✓|
 |OrientDB|✓|✓|✓|✓|
 |Amazon Neptune|✓|✓|✓|✓|
-|HyperGraphDB|✓|✓|-|✓|
+|HyperGraphDB|✓|✓|Not Enough information|✓|
 |InfiniteGraph|-|✓|✓|✓|
 |TigerGraph|✓|✓|✓|✓|
 
+[9][15]
 
 
 
@@ -119,9 +120,10 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
 |Amazon Neptune|No[17]|Yes|
-|HyperGraphDB|No|Not durable[18]|
-|InfiniteGraph|No |Yes|
-|TigerGraph|Yes |Yes|
+|HyperGraphDB|Not Enough Information|Not durable[18]|
+|InfiniteGraph|No|Yes|
+|TigerGraph|Yes [19]|Yes|
+
 [9][10]
 
 
@@ -150,6 +152,7 @@ Generally, graph databases can be used in the area of Social network analyis, re
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|TigerGraph|
 |------|----|-----|-----|------|-----|-----|-----|
 |Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Social network analysis|Geospatial, temporal reasoning, |Network/IT operations, Graph search Forensic Analysis| Network security, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics| Customer 360, AI, and machine learning, Real-Time Monitoring, and Control of Dynamic Networks, Internet of Things|
+
 [1][2][3][4][5][6][7][8]
 
 ## Conclusion
@@ -182,3 +185,4 @@ Computer Information Systems and Industrial Management, Springer International P
 16. ArangoDB Web UI. https://www.arangodb.com/learn/first-day/web-ui/
 17. System Properties Comparison Amazon Neptune vs. ArangoDB.https://db-engines.com/en/system/Amazon+Neptune%3BArangoDB
 18. Database of Databases. https://dbdb.io/db/hypergraphdb
+19. Why Graph Database?.https://www.tigergraph.com/why-graph-databases/#:~:text=TigerGraph%20supports%20transaction%20as%20well,and%20out%20with%20database%20sharding.
