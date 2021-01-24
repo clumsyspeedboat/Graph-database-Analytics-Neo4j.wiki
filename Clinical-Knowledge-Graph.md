@@ -66,7 +66,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 >BiocManager::install(c('AnnotationDbi', 'GO.db', 'preprocessCore', 'impute')) <br/>
 >install.packages(c('flashClust','WGCNA', 'samr'), dependencies=TRUE, repos='http://cran.rstudio.com/') <br/>
 
-### **Problem encountered during step 5** :
+### **Problem encountered during setting up R** :
 
 **1. R isn't recognized by the command prompt**  <br/>
 
