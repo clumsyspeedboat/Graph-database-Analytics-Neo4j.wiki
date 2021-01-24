@@ -58,7 +58,7 @@ Unlike traditional databases, graph database does not have a standard querying l
 |OrientDB|SQL or GREMLIN|JAVA|
 |Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|
 |HyperGraphDB|SQL styled|JAVA|
-|InfiniteGraph|GREMLIN|JAVA|
+|InfiniteGraph|GREMLIN|JAVA(core C++|
 |TigerGraph|GSQL|RESTful HTTP/JSON API|
 
 [1][2][3][4][5][6][7][8]
@@ -70,7 +70,7 @@ To compare the databases from the perspective of data storing, we have considere
 
 | Graph Database | Main Memory| External Memory |Backup |Indexes|
 |----------------|------------|-------------|-------------|--------|
-|ArangoDB|✓|✓|✓|✓|
+|ArangoDB|✓|✓|✓|✓|[15]
 |Neo4j|✓|✓|✓|✓|
 |AllegroGraph |✓|✓|✓|✓|
 |OrientDB|✓|✓|✓|✓|
@@ -78,7 +78,8 @@ To compare the databases from the perspective of data storing, we have considere
 |HyperGraphDB|✓|✓|-|✓|
 |InfiniteGraph|-|✓|✓|✓|
 |TigerGraph|✓|✓|✓|✓|
-[1][2][3][4][5][6][7][8]
+
+
 
 
 
@@ -100,8 +101,9 @@ Some Graph database also stores data as Hypergraphs where the links are often co
 |OrientDB|Supports data models in graph, objects, documents as well as key/value|Property Graph|
 |Amazon Neptune| Supports graph models and RDF|Property graph|
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
-|InfiniteGraph|Labeled directed multigraph|Property graph|
+|InfiniteGraph|Labeled directed multigraph[https://en.wikipedia.org/wiki/InfiniteGraph]|Property graph|
 |TigerGraph|uses a Graph data model and Native graph storage|Property graph|
+
 [1][2][3][4][5][6][7][8]
 
 
@@ -116,11 +118,11 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |Neo4j|No|Yes|
 |AllegroGraph |Yes|Yes|
 |OrientDB|Yes|Yes|
-|Amazon Neptune|No|Yes|
-|HyperGraphDB|No|Not durable|
+|Amazon Neptune|No[17]|Yes|
+|HyperGraphDB|No|Not durable[18]|
 |InfiniteGraph|No |Yes|
 |TigerGraph|Yes |Yes|
-[1][2][3][4][5][6][7][8]
+[9][10]
 
 
 ## Based on support for Graph Visualization. 
@@ -129,7 +131,7 @@ Graph visualization is the ability to visually represent the nodes and edges of 
 
 | Graph Database | Graph Visualization| 
 |----------------|------------|
-|ArangoDB|Graph Viewer included|
+|ArangoDB|Graph Viewer included[16]|
 |Neo4j|Neo4j Bloom included|
 |AllegroGraph |Uses Gruff's visualization capability via web browser|
 |OrientDB|Offers a graph editor to visualize and edit the graphs or we can use a visual tool such as Gephi[12]|
@@ -138,7 +140,7 @@ Graph visualization is the ability to visually represent the nodes and edges of 
 |InfiniteGraph| We can use Infinitegraph Visualizer[13]  |
 |TigerGraph|Visual query Builder and explore graph page |
 
-[1][2][3][4][5][6][7][8]
+
 
 
 
@@ -176,3 +178,7 @@ Neo4j which is the general-purpose Operational Graph database triumphs rest of t
 13. Infinite Graph. Meaningful Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/ <br/>
 14. Pokorný, J.Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
+15. "Storage Engines". https://www.arangodb.com/docs/stable/architecture-storage-engines.html
+16. ArangoDB Web UI. https://www.arangodb.com/learn/first-day/web-ui/
+17. System Properties Comparison Amazon Neptune vs. ArangoDB.https://db-engines.com/en/system/Amazon+Neptune%3BArangoDB
+18. Database of Databases. https://dbdb.io/db/hypergraphdb
