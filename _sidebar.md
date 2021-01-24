@@ -1,14 +1,13 @@
 # [Home](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki)
 
-## Survey of Databases
-* [Graph Databases vs Relational Databases](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Databases-as-a-Replacement-to-Relational-Databases.)
-* [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
-* [Strategies to improve Graph Database](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Strategies-to-improve-Neo4j)
-
 ## Report on the Project
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
 * [Research Question](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Research-Question)
 
+## Survey of Databases
+* [Graph Databases vs Relational Databases](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Databases-as-a-Replacement-to-Relational-Databases.)
+* [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
+* [Strategies to improve Graph Database](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Strategies-to-improve-Neo4j)
 
 ## Hands-on Neo4j
 * [Constraints](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Constraints_Neo4j)
@@ -18,6 +17,6 @@
   1. [LOAD-CSV](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Import-Data-using-LOAD-CSV_Neo4j)
   2. [APOC](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Import-Data-using-APOC_Neo4j)
 
-## Optimization techniques for GDB
+## Optimization techniques for Graph Database Systems
 * [Data Distribution](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#1-data-distribution)
 * [Query decomposition and incremental processing](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#2-query-decomposition-and-incremental-processing)
