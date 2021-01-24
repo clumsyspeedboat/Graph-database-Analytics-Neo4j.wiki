@@ -145,21 +145,6 @@ Generally, graph databases can be used in the area of Social network analyis, re
 
 
 
-### Functionality restriction of Graph Databases
-
-1. Most commercial graph databases do not have a declarative query interface which ultimately means the graph database lacks query optimization abilities.
-2. Most graph database does not have distributed data management which means the functionality to partition and distribute data in networks is not supported
-3. Often graph model is restricted as possibilities of data schema and constraints definition are restricted resulting in data inconsistencies
-4. They support a procedure which sequentially writes data from multiple buffers to a single data stream or reads data from a data stream to multiple buffers ie. most database does not support horizontal scaling
-
-### Other limitation
-1. In most graph databases, It is difficult to efficiently extract a graph from non-graph data stores.
-2. Since most real-world graphs are very dynamic and generate large volumes of data at a rapid rate, it is challenging to store the historical trace compactly and efficiently execute the queries at the same time.
-3. The low latency query execution is more prioritized in current graph databases over high-throughput data analytics.
-4. Parallelisation is crucial in the context of big graphs so that the data can be handled efficiently by one server however only few graph databases have proper implementation of parallelization.
-5. Graph databases are inefficient if the graph datasets to the query are heterogeneous, incompleteness, and inconsistency.
-Most graph databases lack GUI  to quickly add new nodes, set labels, set properties and relationships with a click.
-[14]
 
 
 ### Resources
