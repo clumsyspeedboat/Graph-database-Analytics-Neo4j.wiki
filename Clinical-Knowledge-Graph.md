@@ -28,7 +28,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Step 5:** Add the full path to the Python into Path under Environment variables
 
-**Step 6:** While installing Microsoft Visual C++ Build tools, we can manage the workload and install only **C++ build tool ** under **Workload**
+**Step 6:** While installing Microsoft Visual C++ Build tools, we can manage the workload and install only **C++ build tool** under **Workload**
 
 **Step 7:** Also install the latest version of **MSVC v142 - VS 2019 C++ x64/x86** build tools and **Windows 10 SDK** from **Individual Components**
 
