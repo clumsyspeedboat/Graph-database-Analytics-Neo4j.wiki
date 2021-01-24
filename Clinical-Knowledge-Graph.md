@@ -7,12 +7,13 @@ This specific blog concerns the problems we faced as a team while integrating th
 ## Task: Integrating CKG into Neo4j
 
 ### Requirements
-
-1. Neo4j
+|Software| Hardware |
+|--------|---------|
+|1. Neo4j
 2. Java
 3. Python (Though in document version 3.6 was suggested, python of version 3.8 is more appropriate)
 4. R
-5. Microsoft visual studios
+5. Microsoft visual studios| ----|
 
 ### 1. Setting up Java
 
