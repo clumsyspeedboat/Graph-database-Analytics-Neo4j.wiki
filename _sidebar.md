@@ -12,6 +12,7 @@
 ## Optimization techniques for Graph Database Systems
 * [Data Distribution](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#1-data-distribution)
 * [Query decomposition and incremental processing](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#2-query-decomposition-and-incremental-processing)
+* [Graphical User Interface](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graphical-User-Interface)
 
 ## Clinical Knowledge Graph 
 * [Building Clinical Knowledge Graph with Neo4j](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Clinical-Knowledge-Graph)
