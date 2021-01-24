@@ -141,8 +141,13 @@ Generally, graph databases can be used in the area of Social network analyis, re
 
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|TigerGraph|
 |------|----|-----|-----|------|-----|-----|-----|
-|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Social network analysis|Geospatial, temporal reasoning, |Network/IT operations, Graph search Forensic Analysis| Network security, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics| Customer 360, AI, and machine learning, Real-Time Monitoring and Control of Dynamic Networks, Internet of Things|
+|Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Social network analysis|Geospatial, temporal reasoning, |Network/IT operations, Graph search Forensic Analysis| Network security, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics| Customer 360, AI, and machine learning, Real-Time Monitoring, and Control of Dynamic Networks, Internet of Things|
 
+Conclusion
+
+All graph databases in general provide flexibility and better performance than traditional databases and are built specifically to be scalable and manage highly connected data with great speed. Most graph databases support API to extend the query facility and provide visualization tools for analysis of the graph. Though all the graph databases are driven by the same sense of purpose, the functionality they offer varies to a large extend. Among all the databases we have surveyed, Tigergraph looked promising as not only it supported basic requirement s to handle graph data but had its own visualization tool named Visual Query Builder and had a Graphical user interface. GSQL, the query language used in Tigergraph is similar to SQL therefore it reduces the learning curve for the user if they are already familiar with DQL. The main drawback however was there are no open-sourced vendors yet for Tigergraph. Neo4j which is the general-purpose Operational Graph database triumphs rest of the database mainly because it is an open-sourced database with a large community actively working to improve the product. Neo4j uses Cypher as its standard query language which is optimized for graphs which describes visual patterns in graph utilizing ASCII-Art syntax making it very intuitive.
+Neo4j ability to store graph databases as Native graph storage which facilitates the data to be stored in the same manner as it can be represented gives Neo4j an edge against all the other databases. Databases like ArangoDB, OrientDB, and Amazon Neptune give Graph database as a service whereas Neo4j is a Graph Database and is matured and robust.
+The known cons of Neo4j as a graph database are it doesn't support sharding and its performance doesn't scale to Big Graphs.
 
 
 
@@ -161,6 +166,6 @@ Generally, graph databases can be used in the area of Social network analyis, re
 10. Diogo Fernandes and Jorge Bernardino. Graph databases comparison: Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
 11. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
 12. "OrientDB" https://orientdb.com/docs/3.0.x/studio/working-with-data/graph-editor/
-13.Infinite Graph. Meaningfull Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/
+13.Infinite Graph. Meaningful Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/ <br/>
 14.Pokorný, J.Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
