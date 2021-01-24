@@ -61,7 +61,7 @@ Unlike traditional databases, graph database does not have a standard querying l
 |InfiniteGraph|GREMLIN|JAVA|
 |TigerGraph|GSQL|RESTful HTTP/JSON API|
 
-
+[1][2][3][4][5][6][7][8]
 
 
 ### Based on data storing and support for data storing
@@ -78,6 +78,7 @@ To compare the databases from the perspective of data storing, we have considere
 |HyperGraphDB|✓|✓|-|✓|
 |InfiniteGraph|-|✓|✓|✓|
 |TigerGraph|✓|✓|✓|✓|
+[1][2][3][4][5][6][7][8]
 
 
 
@@ -101,6 +102,7 @@ Some Graph database also stores data as Hypergraphs where the links are often co
 |HyperGraphDB|Support directed Hypergraph model|Hyphergraph|
 |InfiniteGraph|Labeled directed multigraph|Property graph|
 |TigerGraph|uses a Graph data model and Native graph storage|Property graph|
+[1][2][3][4][5][6][7][8]
 
 
 
@@ -118,6 +120,8 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |HyperGraphDB|No|Not durable|
 |InfiniteGraph|No |Yes|
 |TigerGraph|Yes |Yes|
+[1][2][3][4][5][6][7][8]
+
 
 ## Based on support for Graph Visualization. 
 
@@ -129,11 +133,12 @@ Graph visualization is the ability to visually represent the nodes and edges of 
 |Neo4j|Neo4j Bloom included|
 |AllegroGraph |Uses Gruff's visualization capability via web browser|
 |OrientDB|Offers a graph editor to visualize and edit the graphs or we can use a visual tool such as Gephi[12]|
-|Amazon Neptune|Allows visualization of graph using the Neptune Workbemch|
+|Amazon Neptune|Allows visualization of graph using the Neptune Workbench|
 |HyperGraphDB|Have to use third party tool to visualize graph|
 |InfiniteGraph| We can use Infinitegraph Visualizer[13]  |
 |TigerGraph|Visual query Builder and explore graph page |
 
+[1][2][3][4][5][6][7][8]
 
 
 
@@ -143,6 +148,7 @@ Generally, graph databases can be used in the area of Social network analyis, re
 | ArangoDB | Neo4j| AllegroGraph |OrientDB|Amazon Neptune|HyperGraphDB|InfiniteGraph|TigerGraph|
 |------|----|-----|-----|------|-----|-----|-----|
 |Dependency Management, Identity & Access Management, Master Data Management |Artificial Intelligence, Machine learning, Social network analysis|Geospatial, temporal reasoning, |Network/IT operations, Graph search Forensic Analysis| Network security, Knowledge Graphs, Drug Discovery |Natural language processing, Semantic Web Search|Network Management, Cyber Security, Bioinformatics| Customer 360, AI, and machine learning, Real-Time Monitoring, and Control of Dynamic Networks, Internet of Things|
+[1][2][3][4][5][6][7][8]
 
 ## Conclusion
 
