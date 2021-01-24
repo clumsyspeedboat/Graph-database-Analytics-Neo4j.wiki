@@ -98,7 +98,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 > python setup_config_files.py <br/>
 
 
-**Step 4:** Open the file `C:\CKG\src\graphdb_connector\connector_config.yml` and modify the `line: db_url: “0.0.0.0”` to `db_url: “localhost”..
+**Step 4:** Open the file `C:\CKG\src\graphdb_connector\connector_config.yml` and modify the `line: db_url: “0.0.0.0”` to `db_url: “localhost”`
 
 
 ### **Problem Encountered while setting up CKG**
