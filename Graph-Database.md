@@ -46,20 +46,20 @@ To determine the most suitable graph database to be for the clinical knowledge g
 
 ## Comparision of Graph Database Models
 
-### Based on whether a graph database implements database language, API, and GUI.
-Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs and It is a plus point if a graph database has implemented GUI
+### Based on whether a graph database implements database language, API.
+Unlike traditional databases, graph database does not have a standard querying language therefore each graph databases offers their own query language. For data operation and manipulation graph databases usually provide APIs.
 
 
-| Graph Database | Querying language | API |GUI |
-|----------------|-------------------|-----|----|
-|ArangoDB|AQL|JAVA|-|
-|Neo4j|Cypher|JAVA|-|
-|AllegroGraph |SPARQL|JAVA, Python,Perl, C#|✓|
-|OrientDB|SQL or GREMLIN|JAVA|-|
-|Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|-|
-|HyperGraphDB|SQL styled|JAVA|-|
-|InfiniteGraph|GREMLIN|JAVA|-|
-|TigerGraph|GSQL|RESTful HTTP/JSON API|✓|
+| Graph Database | Querying language | API|
+|----------------|-------------------|-----|
+|ArangoDB|AQL|JAVA|
+|Neo4j|Cypher|JAVA|
+|AllegroGraph |SPARQL|JAVA, Python,Perl, C#|
+|OrientDB|SQL or GREMLIN|JAVA|
+|Amazon Neptune|SPARQL or GREMLIN|supports open graph APIs|
+|HyperGraphDB|SQL styled|JAVA|
+|InfiniteGraph|GREMLIN|JAVA|
+|TigerGraph|GSQL|RESTful HTTP/JSON API|
 
 
 
@@ -120,8 +120,9 @@ Sharding is the ability of the database to break the large dataset into smaller 
 |TigerGraph|Yes |Yes|
 
 ## Based on support for Graph Visualization. 
- 
-To interpreter the data, good visualization is a critical component a graph database should include. The ease of visualizing the graph should also be considered.
+
+Graph visualization is the ability to visually represent the nodes and edges of the graph, to explore the patterns from a different perspective. To interpreter the data, good visualization is a critical component a graph database should include. The ease of visualizing the graph should also be considered.
+
 | Graph Database | Graph Visualization| 
 |----------------|------------|
 |ArangoDB|Graph Viewer included|
