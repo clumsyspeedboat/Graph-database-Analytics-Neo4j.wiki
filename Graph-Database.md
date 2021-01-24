@@ -160,13 +160,13 @@ Neo4j which is the general-purpose Operational Graph database triumphs rest of t
 3. "AllegroGraph," https://allegrograph.com/products/allegrograph/.
 4. Iordanov, “Hypergraphdb: a generalized graph database,” in Proceedings of the 2010 international conference on Web-age information management (WAIM). Springer-Verlag, 2010, pp. 1-4. https://www.researchgate.net/publication/225204980_HyperGraphDB_A_Generalized_Graph_Database
 5. "OrientDB" https://orientdb.com/docs/last/index.html <br/>
-6."Amazon Neptune" https://aws.amazon.com/neptune/
+6. "Amazon Neptune" https://aws.amazon.com/neptune/
 7. “Infinitegraph,” http://infinitegraph.com/.
 8. Yu Xu, Victor Lee, Mingxi Wu, Gaurav Deshpande, Alin Deutsch. Native Parallel Graphs: The Next Generation of Graph Database for Real-Time Deep Link Analytics, 2018. https://www.tigergraph.com/wp-content/uploads/2018/09/Native-Parallel-Graphs-The-Next-Generation-of-Graph-Database-for-Real-Time-Deep-Link-Analytics.pdf
 9. Renzo  Angles.   A  comparison  of  current  graph  database  models. _ In 2012 IEEE 28th International Conference on Data Engineering Workshop._ IEEE,apr2012.https://www.researchgate.net/publication/261076480_A_Comparison_of_Current_Graph_Database_Models
 10. Diogo Fernandes and Jorge Bernardino. Graph databases comparison: Alle-groGraph, ArangoDB, InfiniteGraph, neo4j, and OrientDB.  In _Proceedings of the 7th International Conference on Data Science, Technology and Appli-cations_. SCITEPRESS - Science and Technology Publications, 2018. https://www.scitepress.org/Papers/2018/69102/69102.pdf
 11. Deepak Sigh Rawat and Navneet Kumar Kashyap. Graph Database: A complete GDBMS S.urvey. _IJIRST –International Journal for Innovative Research in Science & Technology_. May 2017 (online).http://www.ijirst.org/articles/IJIRSTV3I12047.pdf
 12. "OrientDB" https://orientdb.com/docs/3.0.x/studio/working-with-data/graph-editor/
-13.Infinite Graph. Meaningful Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/ <br/>
-14.Pokorný, J.Graph Databases: Their Power and Limitations 
+13. Infinite Graph. Meaningful Visualization of connected Data. https://www.objectivity.com/meaningful-visualizations-of-connected-data/ <br/>
+14. Pokorný, J.Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
