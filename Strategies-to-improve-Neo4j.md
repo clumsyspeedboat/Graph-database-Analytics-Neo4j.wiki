@@ -20,17 +20,20 @@ We tried to understand in our project of the specific areas where effort is bein
   * General Graph Queries
   * Graph Pattern Matching Queries
 * Shortest Path Approximation
-[2]
+[1]
 
 
 ## So what can be done to Improve the Graph database?
 
-Though Graph database outperforms traditional database in Big Data analysis there is still room for improvement when it comes to optimization of a graph database. 
-
+Though Graph database outperforms traditional database in Big Data analysis there is still room for improvement when it comes to optimization of a graph database.
+* For instance one of the major development going on around graph databases is the development of standard graph querying language for property querying.
+* We have also access that the improvement of the entire Graph database hugely depends on the optimization of the querying process. Example: optimization of the shortest path problem.
+[2]
 
 
 # Sources
-1. Pokorný, J.
+
+1. Gubichev, A. Query Processing and Optimization in Graph Databases 2015. https://www.semanticscholar.org/paper/Query-Processing-and-Optimization-in-Graph-Gubichev/575c8ee3782f37dd0e7df8b9f3161ae3e7783b1c
+2. Pokorný, J.
 Graph Databases: Their Power and Limitations 
 Computer Information Systems and Industrial Management, Springer International Publishing, 2015, 58-69 https://www.researchgate.net/publication/297735790_Graph_Databases_Their_Power_and_Limitations
-2. Gubichev, A. Query Processing and Optimization in Graph Databases 2015. https://www.semanticscholar.org/paper/Query-Processing-and-Optimization-in-Graph-Gubichev/575c8ee3782f37dd0e7df8b9f3161ae3e7783b1c
