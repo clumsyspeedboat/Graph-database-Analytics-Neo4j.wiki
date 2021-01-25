@@ -41,6 +41,34 @@ _source: "Graph Visualization Tools", neo4j, https://neo4j.com/developer/tools-g
 
 The abundance of tools & libraries available in Neo4j, both built-in & external based on JavaScript, gives it quite the upper-hand in terms of flexibility, ease-of-visualization and adaptability. While most of the GUI tools does provide basic support of visualising queries and hover & move around the resulting nodes & edges, some rare ones do provide the extensive functionality of building a whole database from scratch using just the drag & drop feature, examples being 
 
-* **TigerGraph Studio**: built-in GUI for TigerGraph Database
-* **Arrow Tool**: tool which can form nodes and edges using drag & drop builder and can export corresponding cypher code. http://www.apcjones.com/arrows/
-* **Arrows**: https://arrows.app/
+## TigerGraph Studio
+Built-in GUI for TigerGraph Database
+
+## Arrow Tool 
+Tool which can form nodes and edges using drag & drop builder and can export corresponding cypher code. http://www.apcjones.com/arrows/
+
+![Arrow tool](https://user-images.githubusercontent.com/57228346/105695928-f0d50e00-5f02-11eb-8664-132d2ec3a790.PNG)
+
+Cypher Code : 
+
+```
+CREATE 
+  (`1` :`Water Vessel` {name:"Titanic"}) ,
+  (`2` :Passenger {name:'Jack Dawson'}) ,
+  (`3` :Passenger {name:'Rose DeWitt Bukater'}) ,
+  (`4` :Passenger ) ,
+  (`1`)-[:`Carried` ]->(`2`),
+  (`1`)-[:`Carried` ]->(`3`),
+  (`2`)-[:``Made Sketch Of`` ]->(`4`)
+```
+## Arrows 
+https://arrows.app/
+
+![Arrows](https://user-images.githubusercontent.com/57228346/105695939-f3376800-5f02-11eb-88ad-13fba7871de1.PNG)
+
+Cypher Code : 
+
+```
+MATCH path0 = (:`species: Homo Sapien`)-[:affected by]->(:`type: flu`)-[:is spread by]->(:`species: Stupid Sapiens`)
+RETURN path0
+```
