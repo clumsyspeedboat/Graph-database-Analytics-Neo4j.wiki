@@ -39,4 +39,8 @@ We provide a thorough overview of the Graphical User Interface in the following 
 
 _source: "Graph Visualization Tools", neo4j, https://neo4j.com/developer/tools-graph-visualization/_ 
 
-The abundance of tools & libraries available in Neo4j, both built-in & external based on JavaScript, gives it quite the upperhand in terms of flexibility, ease-of-visualization and adaptability.
+The abundance of tools & libraries available in Neo4j, both built-in & external based on JavaScript, gives it quite the upper-hand in terms of flexibility, ease-of-visualization and adaptability. While most of the GUI tools does provide basic support of visualising queries and hover & move around the resulting nodes & edges, some rare ones do provide the extensive functionality of building a whole database from scratch using just the drag & drop feature, examples being 
+
+* TigerGraph Studio: built-in GUI for TigerGraph Database
+* Arrow Tool: tool which can form nodes and edges using drag & drop builder and can export corresponding cypher code. http://www.apcjones.com/arrows/
+* Arrows: arrows.app/
