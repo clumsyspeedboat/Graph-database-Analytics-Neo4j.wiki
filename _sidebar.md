@@ -16,6 +16,7 @@
 
 ## Clinical Knowledge Graph 
 * [Building Clinical Knowledge Graph with Neo4j](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Clinical-Knowledge-Graph)
+* [Metaproteomics Data](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Metaproteomics-Data)
 
 ## Hands-on Neo4j
 * [Constraints](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Constraints_Neo4j)
