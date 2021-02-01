@@ -1,5 +1,7 @@
 # Welcome to the Graph-database-Analytics-Neo4j- wiki!
 
+![Mindmap_Graph Analytic](https://user-images.githubusercontent.com/57228346/106403102-2a3ed980-642d-11eb-97bc-741f3a7f8ec8.png)
+
 ## Work Packages:
 
 ### WP 1: Survey on state of the art in graph acceleration
