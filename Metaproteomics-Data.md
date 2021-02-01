@@ -12,6 +12,10 @@ Proteins & peptides are kind of similar through structural aspects. Peptides act
 
 ## Metaprotein
 
+Metaproteins are protein groups that consider the special use case of metaproteomics. In order to deal with homologous proteins, which are expected in a multi-species system, proteins are grouped into metaproteins using a set of rules. The metaprotein will then be assigned a taxonomy based on the proteins that it contains depending on the specification the user provides. Unlike protein groups used by other proteomics tools, metaproteins should not be considered a single protein with an ambiguous identification, but instead, they constitute a group of related proteins all of which are potentially contained in the sample. From this it follows that metaproteins will sometimes be assigned apparently unspecific taxonomies (i.e. Superkingdom rank), which indicates that the protein sequences on which the metaprotein is based are highly conserved across different taxa, making a specific taxonomic assignment impossible in a microbial community of multiple unknown species. Metaproteins will also combine other metadata from its proteins into a single entry: UniProt Keywords, UniRef Clusters, KEGG Orthology and enzyme commission numbers (EC).
+
+Metaproteins will be created according to the rules the user chooses. All three rules can be combined in any combination. The three rules are: 1. Peptide Rule, 2. Cluster Rule and 3. Taxonomy Rule as seen in Figure 1. Table 1 shows all available options and gives a description of how it will affect the metaprotein generation.
+
 ![Shared Peptide](https://user-images.githubusercontent.com/57228346/106404056-a9cea780-6431-11eb-9c30-603872269bbc.png)
 
 ![Shared Subset](https://user-images.githubusercontent.com/57228346/106404050-a6d3b700-6431-11eb-8ede-57282efd4497.png)
