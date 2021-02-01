@@ -11,3 +11,11 @@ Proteins, composed of **amino acids**, are the most essential building block of 
 Proteins & peptides are kind of similar through structural aspects. Peptides act like a subset for protein consisting between **2 - 50** amino acids held together by peptide bonds, whereas proteins consists of **50 or more** mino acids
 
 ## Metaprotein
+
+![Shared Peptide](https://user-images.githubusercontent.com/57228346/106404056-a9cea780-6431-11eb-9c30-603872269bbc.png)
+
+![Shared Subset](https://user-images.githubusercontent.com/57228346/106404050-a6d3b700-6431-11eb-8ede-57282efd4497.png)
+
+![clusterrule](https://user-images.githubusercontent.com/57228346/106404052-a89d7a80-6431-11eb-98fe-ae8d078f403b.png)
+
+![taxonomy](https://user-images.githubusercontent.com/57228346/106404055-a9361100-6431-11eb-8306-527975a5727d.png)
