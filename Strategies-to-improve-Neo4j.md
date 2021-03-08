@@ -10,7 +10,7 @@ According to the paper written by Andrey Gubichev on Query Processing and Optimi
 
 [2]
 
-## Drawbacks we have encountered while operating with Graph Database :
+## Drawbacks we have encountered while operating with Graph Database:
 * Getting adapted to a new language due to lack of standardized query language
 * Requires high-end hardware configuration for smooth operation
 * Several available to plug-ins available to increase functionality - Which to use?
