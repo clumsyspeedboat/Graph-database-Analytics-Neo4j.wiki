@@ -72,7 +72,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 **Solution:** add path to executable R in **Path** under **user variable** as well
 
-### 4. Create a virtual environemt
+### 4. Create a virtual environment
 
 **Step 1:** Create a Virtual environment with the command python 
 >-m venv path\to\env_name
@@ -92,6 +92,12 @@ This specific blog concerns the problems we faced as a team while integrating th
 > pip3 install --upgrade pip <br/>
 > pip3 install --ignore-installed -r requirements.txt <br/>
 
+### Problem: User accesses denied
+
+*Solution
+
+> pip install --upgrade pip <br/>
+> pip install --ignore-installed -r requirements.txt <br/>
 
 **Step 3:** Create an appropriate directory architecture within the local copy of the cloned repository using the following commands <br/>
 > python setup_CKG.py <br/>
