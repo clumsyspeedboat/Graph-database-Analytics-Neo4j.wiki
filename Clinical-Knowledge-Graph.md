@@ -94,7 +94,7 @@ This specific blog concerns the problems we faced as a team while integrating th
 
 ### Problem: User accesses denied
 
-*Solution
+**Solution**
 
 > pip install --upgrade pip <br/>
 > pip install --ignore-installed -r requirements.txt <br/>
