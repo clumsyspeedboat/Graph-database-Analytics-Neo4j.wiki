@@ -18,7 +18,7 @@ Metaproteins will be created according to the rules the user chooses. All three 
 * Peptide Rule 
 * Cluster Rule and 
 * Taxonomy Rule 
-as seen in Figure 1. 
+as seen in Figure 1. \\
 Table 1 shows all available options and gives a description of how they will affect the metaprotein generation.
 
 ![Shared Peptide](https://user-images.githubusercontent.com/57228346/106404056-a9cea780-6431-11eb-9c30-603872269bbc.png)
