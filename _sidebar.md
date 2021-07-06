@@ -1,6 +1,6 @@
 # [Home](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki)
 
-## Report on the Project
+## Project Report
 * [Overleaf with Jabref](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Overleaf-with-Jabref)
 * [Research Question](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Research-Question)
 
