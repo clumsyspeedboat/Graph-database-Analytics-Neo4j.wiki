@@ -1,6 +1,6 @@
 # Welcome to the Graph-database-Analytics-Neo4j- wiki!
 
-![Mindmap_Graph Analytic](https://user-images.githubusercontent.com/57228346/106403102-2a3ed980-642d-11eb-97bc-741f3a7f8ec8.png)
+![mindmap](https://user-images.githubusercontent.com/57228346/126907002-013104ac-564c-438f-ad3e-87289f647f9e.png)
 
 ## Work Packages:
 
