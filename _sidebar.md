@@ -13,7 +13,7 @@
 * [Building Clinical Knowledge Graph with Neo4j](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Clinical-Knowledge-Graph)
 * [Metaproteomics Data](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Metaproteomics-Data)
 
-# Useful Links
+# Useful Links : Neo4j
 * [Optimization techniques for Graph Database Systems](http://www.ttcenter.ir/ArticleFiles/ENARTICLE/3428.pdf)
 * [Neo4j : Constraints](https://neo4j.com/graphacademy/training-intro-40/13-defining-constraints-data/)
 * [Neo4j : Indexes](https://neo4j.com/graphacademy/training-intro-40/14-using-indexes/)
