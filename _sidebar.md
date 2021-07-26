@@ -9,19 +9,16 @@
 * [Graph Database Systems](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graph-Database)
 * [Strategies to improve Graph Database](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Strategies-to-improve-Neo4j)
 
-## Optimization techniques for Graph Database Systems
-* [Data Distribution](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#1-data-distribution)
-* [Query decomposition and incremental processing](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Optimization-techniques#2-query-decomposition-and-incremental-processing)
-* [Graphical User Interface](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Graphical-User-Interface)
-
 ## Clinical Knowledge Graph 
 * [Building Clinical Knowledge Graph with Neo4j](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Clinical-Knowledge-Graph)
 * [Metaproteomics Data](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Metaproteomics-Data)
 
-## Hands-on Neo4j
-* [Constraints](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Constraints_Neo4j)
-* [Indexes](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Indexing_Neo4j)
-* [Analyze Query](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Analyze-Query_Neo4j)
+# Useful Links
+* [Optimization techniques for Graph Database Systems](http://www.ttcenter.ir/ArticleFiles/ENARTICLE/3428.pdf)
+* [Neo4j : Constraints](https://neo4j.com/graphacademy/training-intro-40/13-defining-constraints-data/)
+* [Neo4j : Indexes](https://neo4j.com/graphacademy/training-intro-40/14-using-indexes/)
+* [Analyze Query](https://neo4j.com/graphacademy/training-intro-40/15-using-query-best-practices/)
 * Load Data:
-  1. [LOAD-CSV](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Import-Data-using-LOAD-CSV_Neo4j)
-  2. [APOC](https://github.com/sitashmarajbhandari7879/Graph-database-Analytics-Neo4j-/wiki/Import-Data-using-APOC_Neo4j)
+  1. [LOAD-CSV](https://neo4j.com/graphacademy/training-intro-40/17-using-load-csv-import/)
+  2. [APOC](https://neo4j.com/developer/neo4j-apoc/)
+  3. [GDS](https://neo4j.com/docs/graph-data-science/current/)
