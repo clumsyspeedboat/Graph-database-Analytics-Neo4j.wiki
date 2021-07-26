@@ -18,7 +18,7 @@
 * [Neo4j : Constraints](https://neo4j.com/graphacademy/training-intro-40/13-defining-constraints-data/)
 * [Neo4j : Indexes](https://neo4j.com/graphacademy/training-intro-40/14-using-indexes/)
 * [Analyze Query](https://neo4j.com/graphacademy/training-intro-40/15-using-query-best-practices/)
-* Load Data:
+* Querying:
   1. [LOAD-CSV](https://neo4j.com/graphacademy/training-intro-40/17-using-load-csv-import/)
   2. [APOC](https://neo4j.com/developer/neo4j-apoc/)
   3. [GDS](https://neo4j.com/docs/graph-data-science/current/)
